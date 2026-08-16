@@ -180,8 +180,22 @@ def get_travel_suggestions():
         interests = data.get('interests', [])
         num_people = data.get('numPeople', 1)
         budget = data.get('budget', 1000)
+        currency = data.get('currency', 'USD')
 
-        cache_key = f"trip_{destination}_{days}_{budget}_{num_people}"
+        currency_symbols = {
+            "USD": "$",
+            "INR": "₹",
+            "EUR": "€",
+            "GBP": "£",
+            "AUD": "A$",
+            "CAD": "C$",
+            "SGD": "S$",
+        }
+
+        currency_symbol = currency_symbols.get(currency, currency)
+        
+
+        cache_key = f"trip_{destination}_{days}_{budget}_{num_people}_{currency}"
         cached = get_cached(cache_key)
         if cached:
             print(f"Cache hit for trip: {destination}")
@@ -208,8 +222,16 @@ def get_travel_suggestions():
             prompt = f"""You are a travel planner. Create a detailed {days}-day itinerary for {destination}.
 
 BUDGET CONTEXT:
-- Total: ${budget} for {num_people} people = ${ppd}/person/day ({budget_type} travel)
-- Distribute evenly: ~{max(1, max_attr // days)} attractions per day
+- Total budget: {currency_symbol}{budget} {currency} for {num_people} people
+- Budget per person per day: {currency_symbol}{ppd} {currency}
+- Travel style: {budget_type}
+
+CURRENCY RULES:
+1. The user's selected currency is {currency}.
+2. ALL prices MUST be displayed in {currency}.
+3. Use the symbol {currency_symbol} for every price.
+4. NEVER use USD or "$" unless the selected currency is USD.
+5. Keep attraction costs realistic for {destination}.
 
 RULES:
 1. ONLY use attractions from the list below
