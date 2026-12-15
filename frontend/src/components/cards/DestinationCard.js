@@ -59,7 +59,7 @@ const styles = StyleSheet.create({
   },
   cardDescription: {
     fontSize: 14,
-    color: "#666",
+    color: "#6E6455",
     lineHeight: 20,
     marginBottom: 12,
   },
@@ -70,12 +70,12 @@ const styles = StyleSheet.create({
   },
   cardCost: {
     fontSize: 18,
-    color: "#6200ee",
+    color: "#2B271B",
     fontWeight: "bold",
   },
   cardLink: {
     fontSize: 14,
-    color: "#6200ee",
+    color: "#2B271B",
     fontWeight: "600",
   },
 });
