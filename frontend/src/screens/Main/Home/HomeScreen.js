@@ -29,7 +29,7 @@ const FEATURE_CARDS = [
     desc: "Compare prices across 500+ routes. Seamless connections between your destinations.",
     image:
       "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
-    color: "#1a237e",
+    color: "#494232",
     tag: "New Feature",
   },
   {
@@ -39,7 +39,7 @@ const FEATURE_CARDS = [
     desc: "Get recommendations based on your budget tier, group size, and travel style.",
     image:
       "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
-    color: "#4a148c",
+    color: "#494232",
     tag: "AI Powered",
   },
   {
@@ -49,7 +49,7 @@ const FEATURE_CARDS = [
     desc: "Curated restaurants, street food spots and hidden gems at every destination.",
     image:
       "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80",
-    color: "#e65100",
+    color: "#EF6E50",
     tag: "1000+ Spots",
   },
 ];
@@ -150,7 +150,7 @@ export default function HomeScreen({ navigation }) {
           {item.city}
         </Text>
         <View style={styles.horizCardMeta}>
-          <Ionicons name="star" size={11} color="#FFD700" />
+          <Ionicons name="star" size={11} color="#F2913F" />
           <Text style={styles.horizCardRating}> {item.rating}</Text>
           <Text style={styles.horizCardCost}> {item.avgCost}</Text>
         </View>
@@ -175,7 +175,7 @@ export default function HomeScreen({ navigation }) {
         <Text style={styles.featuredCountry}>{item.country}</Text>
         <View style={styles.featuredMeta}>
           <View style={styles.featuredMetaItem}>
-            <Ionicons name="star" size={13} color="#FFD700" />
+            <Ionicons name="star" size={13} color="#F2913F" />
             <Text style={styles.featuredMetaText}> {item.rating}</Text>
           </View>
           <View style={styles.featuredMetaItem}>
@@ -189,7 +189,7 @@ export default function HomeScreen({ navigation }) {
         </View>
         {/* ← theme.primary used inline here */}
         <TouchableOpacity
-          style={[styles.featuredBtn, { backgroundColor: theme.primary }]}
+          style={[styles.featuredBtn, { backgroundColor: theme.accent }]}
           onPress={() =>
             navigation.navigate("Planner", {
               prefillDestination: item.city,
@@ -197,7 +197,7 @@ export default function HomeScreen({ navigation }) {
             })
           }
         >
-          <Text style={styles.featuredBtnText}>Plan This Trip ✨</Text>
+          <Text style={styles.featuredBtnText}>Plan this trip</Text>
         </TouchableOpacity>
       </View>
     </TouchableOpacity>
@@ -241,7 +241,7 @@ export default function HomeScreen({ navigation }) {
               <Ionicons name="person-circle-outline" size={36} color="#fff" />
             </TouchableOpacity>
           </View>
-          <Text style={styles.greeting}>{getGreeting()} 👋</Text>
+          <Text style={styles.greeting}>{getGreeting()}</Text>
           <Text style={styles.userName}>{getUserName()}</Text>
           <TouchableOpacity
             style={styles.planCTA}
@@ -249,12 +249,12 @@ export default function HomeScreen({ navigation }) {
             activeOpacity={0.9}
           >
             <View style={{ flex: 1 }}>
-              <Text style={styles.planCTATitle}>✨ Plan Your Trip with AI</Text>
+              <Text style={styles.planCTATitle}>Plan a trip</Text>
               <Text style={styles.planCTASub}>
-                Personalized itinerary in seconds
+                Pick a city, dates and budget
               </Text>
             </View>
-            <Ionicons name="arrow-forward-circle" size={34} color="#fff" />
+            <Ionicons name="arrow-forward-circle" size={34} color="#2B271B" />
           </TouchableOpacity>
         </View>
 
@@ -270,7 +270,7 @@ export default function HomeScreen({ navigation }) {
               <View style={styles.sectionHeader}>
                 <View>
                   <Text style={styles.sectionTitle}>
-                    🌟 Featured Destinations
+                    Featured destinations
                   </Text>
                   <Text style={[styles.sectionAlgo, { color: theme.primary }]}>
                     Swipe to explore
@@ -314,7 +314,7 @@ export default function HomeScreen({ navigation }) {
             <View style={styles.featureSection}>
               <View style={styles.sectionHeader}>
                 <View>
-                  <Text style={styles.sectionTitle}>🌍 Explore VoyageHub</Text>
+                  <Text style={styles.sectionTitle}>Explore VoyageHub</Text>
                   <Text style={[styles.sectionAlgo, { color: theme.primary }]}>
                     Everything in one place
                   </Text>
@@ -350,7 +350,7 @@ export default function HomeScreen({ navigation }) {
             <View style={styles.section}>
               <View style={styles.sectionHeader}>
                 <View>
-                  <Text style={styles.sectionTitle}>🔥 Trending Now</Text>
+                  <Text style={styles.sectionTitle}>Trending Now</Text>
                   <Text style={[styles.sectionAlgo, { color: theme.primary }]}>
                     Popularity Score Algorithm
                   </Text>
@@ -405,7 +405,7 @@ export default function HomeScreen({ navigation }) {
             {recentTrips.length > 0 && (
               <View style={styles.section}>
                 <View style={styles.sectionHeader}>
-                  <Text style={styles.sectionTitle}>📍 Your Recent Trips</Text>
+                  <Text style={styles.sectionTitle}>Your Recent Trips</Text>
                   <TouchableOpacity
                     onPress={() => navigation.navigate("MyTrips")}
                   >
@@ -439,7 +439,7 @@ export default function HomeScreen({ navigation }) {
                         {trip.group_type || "Trip"}
                       </Text>
                     </View>
-                    <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                    <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                   </TouchableOpacity>
                 ))}
               </View>
@@ -472,7 +472,7 @@ export default function HomeScreen({ navigation }) {
 
 // Styles stay exactly the same — no changes needed here
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: { paddingTop: 50, paddingHorizontal: 20, paddingBottom: 24 },
   appNameRow: {
     flexDirection: "row",
@@ -497,7 +497,7 @@ const styles = StyleSheet.create({
   planCTA: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "rgba(255,255,255,0.18)",
+    backgroundColor: "#F2913F",
     borderRadius: 16,
     padding: 16,
     borderWidth: 1,
@@ -505,11 +505,11 @@ const styles = StyleSheet.create({
   },
   planCTATitle: {
     fontSize: 15,
-    fontWeight: "700",
-    color: "#fff",
+    fontWeight: "800",
+    color: "#2B271B",
     marginBottom: 2,
   },
-  planCTASub: { fontSize: 12, color: "rgba(255,255,255,0.8)" },
+  planCTASub: { fontSize: 12, color: "rgba(43,39,27,0.75)" },
   section: { marginTop: 22, paddingLeft: 16 },
   featureSection: { marginTop: 22, paddingHorizontal: 16 },
   sectionHeader: {
@@ -519,7 +519,7 @@ const styles = StyleSheet.create({
     marginBottom: 14,
     paddingRight: 16,
   },
-  sectionTitle: { fontSize: 17, fontWeight: "700", color: "#333" },
+  sectionTitle: { fontSize: 17, fontWeight: "700", color: "#2B271B" },
   sectionAlgo: { fontSize: 10, marginTop: 2 },
   seeAll: { fontSize: 12, fontWeight: "600" },
   featureCard: {
@@ -532,7 +532,7 @@ const styles = StyleSheet.create({
   featureCardImage: {
     width: "100%",
     height: "100%",
-    backgroundColor: "#e0e0e0",
+    backgroundColor: "#E3DACB",
   },
   featureCardOverlay: {
     position: "absolute",
@@ -580,7 +580,7 @@ const styles = StyleSheet.create({
     marginRight: 12,
     elevation: 5,
   },
-  featuredImage: { width: "100%", height: "100%", backgroundColor: "#e0e0e0" },
+  featuredImage: { width: "100%", height: "100%", backgroundColor: "#E3DACB" },
   featuredOverlay: {
     position: "absolute",
     bottom: 0,
@@ -595,12 +595,12 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: 14,
     left: 14,
-    backgroundColor: "#FFD700",
+    backgroundColor: "#F2913F",
     borderRadius: 20,
     paddingHorizontal: 10,
     paddingVertical: 4,
   },
-  featuredBadgeText: { fontSize: 11, fontWeight: "700", color: "#333" },
+  featuredBadgeText: { fontSize: 11, fontWeight: "700", color: "#2B271B" },
   featuredCity: { fontSize: 26, fontWeight: "800", color: "#fff" },
   featuredCountry: {
     fontSize: 14,
@@ -618,11 +618,11 @@ const styles = StyleSheet.create({
   featuredCost: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#00e676",
+    color: "#F2913F",
     marginLeft: "auto",
   },
   featuredBtn: { paddingVertical: 10, borderRadius: 12, alignItems: "center" },
-  featuredBtnText: { fontSize: 14, fontWeight: "700", color: "#fff" },
+  featuredBtnText: { fontSize: 14, fontWeight: "700", color: "#2B271B" },
   dotsRow: {
     flexDirection: "row",
     justifyContent: "center",
@@ -630,7 +630,7 @@ const styles = StyleSheet.create({
     marginTop: 12,
     paddingRight: 16,
   },
-  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#ddd" },
+  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#E3DACB" },
   dotActive: { width: 18 },
   horizCard: {
     width: 140,
@@ -640,7 +640,7 @@ const styles = StyleSheet.create({
     overflow: "hidden",
     elevation: 3,
   },
-  horizCardImage: { width: "100%", height: "100%", backgroundColor: "#e0e0e0" },
+  horizCardImage: { width: "100%", height: "100%", backgroundColor: "#E3DACB" },
   horizCardOverlay: {
     position: "absolute",
     bottom: 0,
@@ -656,7 +656,7 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   horizCardMeta: { flexDirection: "row", alignItems: "center" },
-  horizCardRating: { fontSize: 11, color: "#FFD700", fontWeight: "600" },
+  horizCardRating: { fontSize: 11, color: "#F2913F", fontWeight: "600" },
   horizCardCost: { fontSize: 11, color: "rgba(255,255,255,0.8)" },
   budgetCard: {
     flexDirection: "row",
@@ -670,12 +670,12 @@ const styles = StyleSheet.create({
     borderLeftWidth: 4,
   },
   budgetLeft: { flex: 1 },
-  budgetAlgoLabel: { fontSize: 11, color: "#888", marginBottom: 4 },
-  budgetDest: { fontSize: 14, fontWeight: "700", color: "#333" },
+  budgetAlgoLabel: { fontSize: 11, color: "#8C8273", marginBottom: 4 },
+  budgetDest: { fontSize: 14, fontWeight: "700", color: "#2B271B" },
   budgetAlgo: { fontSize: 10, marginTop: 2 },
   budgetRight: { alignItems: "flex-end" },
   budgetAmount: { fontSize: 24, fontWeight: "800" },
-  budgetTier: { fontSize: 11, color: "#888" },
+  budgetTier: { fontSize: 11, color: "#8C8273" },
   recentCard: {
     flexDirection: "row",
     alignItems: "center",
@@ -694,8 +694,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginRight: 12,
   },
-  recentDest: { fontSize: 15, fontWeight: "700", color: "#333" },
-  recentSub: { fontSize: 12, color: "#888", marginTop: 2 },
+  recentDest: { fontSize: 15, fontWeight: "700", color: "#2B271B" },
+  recentSub: { fontSize: 12, color: "#8C8273", marginTop: 2 },
   loginBanner: {
     flexDirection: "row",
     alignItems: "center",

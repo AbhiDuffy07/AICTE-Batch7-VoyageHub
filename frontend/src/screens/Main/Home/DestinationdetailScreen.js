@@ -159,7 +159,7 @@ export default function DestinationDetailScreen({ route, navigation }) {
         key={i}
         name={i < rating ? "star" : "star-outline"}
         size={16}
-        color="#FFD700"
+        color="#F2913F"
       />
     ));
 
@@ -180,7 +180,7 @@ export default function DestinationDetailScreen({ route, navigation }) {
             <Ionicons
               name={isSaved ? "heart" : "heart-outline"}
               size={24}
-              color={isSaved ? "#ff3b30" : "#fff"}
+              color={isSaved ? "#EF6E50" : "#fff"}
             />
           </TouchableOpacity>
           <TouchableOpacity style={styles.iconButton} onPress={handleShare}>
@@ -274,12 +274,12 @@ export default function DestinationDetailScreen({ route, navigation }) {
         <View style={styles.contentSection}>
           <View style={styles.section}>
             <View style={styles.reviewHeader}>
-              <Text style={styles.sectionTitle}>⭐ Reviews</Text>
+              <Text style={styles.sectionTitle}>Reviews</Text>
               <View style={styles.ratingBadge}>
                 <Text style={styles.ratingText}>
                   {destination.rating || "4.8"}
                 </Text>
-                <Ionicons name="star" size={14} color="#FFD700" />
+                <Ionicons name="star" size={14} color="#F2913F" />
               </View>
             </View>
             {reviews.map((review) => (
@@ -300,7 +300,7 @@ export default function DestinationDetailScreen({ route, navigation }) {
           <View style={styles.contentSection}>
             <View style={styles.section}>
               <Text style={styles.sectionTitle}>
-                🌟 More in {destination.country}
+                More in {destination.country}
               </Text>
               <FlatList
                 horizontal
@@ -384,7 +384,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   imageContainer: { width: "100%", height: 350 },
-  heroImage: { width: "100%", height: "100%", backgroundColor: "#f0f0f0" },
+  heroImage: { width: "100%", height: "100%", backgroundColor: "#ECE5DA" },
   contentSection: { backgroundColor: "#fff", paddingHorizontal: 20 },
   title: {
     fontSize: 28,
@@ -394,12 +394,12 @@ const styles = StyleSheet.create({
     marginTop: 24,
   },
   locationRow: { flexDirection: "row", alignItems: "center", marginBottom: 20 },
-  country: { fontSize: 16, color: "#666", marginLeft: 6 },
-  dot: { marginHorizontal: 8, color: "#ccc" },
+  country: { fontSize: 16, color: "#6E6455", marginLeft: 6 },
+  dot: { marginHorizontal: 8, color: "#CFC5B5" },
   type: { fontSize: 16, fontWeight: "600" },
   statsContainer: {
     flexDirection: "row",
-    backgroundColor: "#f8f9fa",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     padding: 16,
     marginBottom: 24,
@@ -408,16 +408,16 @@ const styles = StyleSheet.create({
   statValue: {
     fontSize: 18,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 4,
   },
-  statLabel: { fontSize: 12, color: "#666" },
-  divider: { width: 1, backgroundColor: "#ddd", marginHorizontal: 12 },
+  statLabel: { fontSize: 12, color: "#6E6455" },
+  divider: { width: 1, backgroundColor: "#E3DACB", marginHorizontal: 12 },
   section: { marginBottom: 24 },
   sectionTitle: {
     fontSize: 20,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 12,
   },
   loadingRow: {
@@ -426,7 +426,7 @@ const styles = StyleSheet.create({
     gap: 10,
     paddingVertical: 8,
   },
-  loadingText: { fontSize: 14, color: "#999" },
+  loadingText: { fontSize: 14, color: "#8C8273" },
   description: { fontSize: 15, color: "#444", lineHeight: 24 },
   galleryContent: { paddingRight: 20 },
   galleryCard: { marginRight: 12 },
@@ -434,11 +434,11 @@ const styles = StyleSheet.create({
     width: 200,
     height: 140,
     borderRadius: 12,
-    backgroundColor: "#f0f0f0",
+    backgroundColor: "#ECE5DA",
   },
   galleryLabel: {
     fontSize: 12,
-    color: "#555",
+    color: "#5F554B",
     marginTop: 6,
     width: 200,
     textAlign: "center",
@@ -452,7 +452,7 @@ const styles = StyleSheet.create({
   ratingBadge: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFF8DC",
+    backgroundColor: "#FBF1E4",
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 16,
@@ -460,11 +460,11 @@ const styles = StyleSheet.create({
   ratingText: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#333",
+    color: "#2B271B",
     marginRight: 4,
   },
   reviewCard: {
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     padding: 14,
     borderRadius: 10,
     marginBottom: 10,
@@ -475,9 +475,9 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: 6,
   },
-  reviewName: { fontSize: 15, fontWeight: "600", color: "#333" },
+  reviewName: { fontSize: 15, fontWeight: "600", color: "#2B271B" },
   reviewStars: { flexDirection: "row" },
-  reviewText: { fontSize: 14, color: "#666", lineHeight: 20 },
+  reviewText: { fontSize: 14, color: "#6E6455", lineHeight: 20 },
   recContent: { paddingRight: 20 },
   recCard: {
     width: 140,
@@ -486,7 +486,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     overflow: "hidden",
   },
-  recImage: { width: "100%", height: "100%", backgroundColor: "#f0f0f0" },
+  recImage: { width: "100%", height: "100%", backgroundColor: "#ECE5DA" },
   recOverlay: {
     position: "absolute",
     bottom: 0,
