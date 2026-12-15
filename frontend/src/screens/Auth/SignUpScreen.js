@@ -128,7 +128,7 @@ export default function SignUpScreen({ navigation }) {
           style={styles.backBtn}
           onPress={() => navigation.goBack()}
         >
-          <Ionicons name="arrow-back" size={24} color="#333" />
+          <Ionicons name="arrow-back" size={24} color="#2B271B" />
         </TouchableOpacity>
 
         {/* HEADER */}
@@ -150,7 +150,7 @@ export default function SignUpScreen({ navigation }) {
               disabled={googleLoading}
             >
               {googleLoading ? (
-                <ActivityIndicator size="small" color="#333" />
+                <ActivityIndicator size="small" color="#2B271B" />
               ) : (
                 <>
                   <Text style={styles.googleIcon}>G</Text>
@@ -170,7 +170,7 @@ export default function SignUpScreen({ navigation }) {
               <Ionicons
                 name="mail-outline"
                 size={20}
-                color="#6200ee"
+                color="#2B271B"
                 style={{ marginRight: 10 }}
               />
               <TextInput
@@ -181,13 +181,13 @@ export default function SignUpScreen({ navigation }) {
                 keyboardType="email-address"
                 autoCapitalize="none"
                 autoCorrect={false}
-                placeholderTextColor="#aaa"
+                placeholderTextColor="#A69C8C"
               />
             </View>
             <TouchableOpacity
               style={[
                 styles.mainBtn,
-                sendingOTP && { backgroundColor: "#999" },
+                sendingOTP && { backgroundColor: "#8C8273" },
               ]}
               onPress={handleSendOTP}
               disabled={sendingOTP}
@@ -205,7 +205,7 @@ export default function SignUpScreen({ navigation }) {
         {step === 2 && (
           <>
             <View style={styles.sentBox}>
-              <Ionicons name="mail" size={32} color="#6200ee" />
+              <Ionicons name="mail" size={32} color="#2B271B" />
               <Text style={styles.sentTitle}>Check Your Email</Text>
               <Text style={styles.sentDesc}>
                 6-digit code sent to{"\n"}
@@ -218,7 +218,7 @@ export default function SignUpScreen({ navigation }) {
               <Ionicons
                 name="keypad-outline"
                 size={20}
-                color="#6200ee"
+                color="#2B271B"
                 style={{ marginRight: 10 }}
               />
               <TextInput
@@ -232,11 +232,11 @@ export default function SignUpScreen({ navigation }) {
                 keyboardType="number-pad"
                 maxLength={6}
                 autoFocus
-                placeholderTextColor="#ccc"
+                placeholderTextColor="#CFC5B5"
               />
             </View>
             <TouchableOpacity
-              style={[styles.mainBtn, verifying && { backgroundColor: "#999" }]}
+              style={[styles.mainBtn, verifying && { backgroundColor: "#8C8273" }]}
               onPress={handleVerifyOTP}
               disabled={verifying}
             >
@@ -274,7 +274,7 @@ export default function SignUpScreen({ navigation }) {
               <Ionicons
                 name="person-outline"
                 size={20}
-                color="#6200ee"
+                color="#2B271B"
                 style={{ marginRight: 10 }}
               />
               <TextInput
@@ -284,13 +284,13 @@ export default function SignUpScreen({ navigation }) {
                 onChangeText={setUsername}
                 autoCapitalize="words"
                 autoFocus
-                placeholderTextColor="#aaa"
+                placeholderTextColor="#A69C8C"
               />
             </View>
             <TouchableOpacity
               style={[
                 styles.mainBtn,
-                savingName && { backgroundColor: "#999" },
+                savingName && { backgroundColor: "#8C8273" },
               ]}
               onPress={handleSaveUsername}
               disabled={savingName}
@@ -324,8 +324,8 @@ const styles = StyleSheet.create({
   backBtn: { marginBottom: 20 },
   logoSection: { alignItems: "center", marginBottom: 24 },
   logo: { fontSize: 52, marginBottom: 12 },
-  title: { fontSize: 28, fontWeight: "800", color: "#222", marginBottom: 6 },
-  subtitle: { fontSize: 16, color: "#888" },
+  title: { fontSize: 28, fontWeight: "800", color: "#2B271B", marginBottom: 6 },
+  subtitle: { fontSize: 16, color: "#8C8273" },
   stepRow: {
     flexDirection: "row",
     justifyContent: "center",
@@ -337,23 +337,23 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: "#eee",
+    backgroundColor: "#E3DACB",
     justifyContent: "center",
     alignItems: "center",
   },
-  stepDotActive: { backgroundColor: "#6200ee" },
-  stepNum: { fontSize: 13, fontWeight: "700", color: "#999" },
+  stepDotActive: { backgroundColor: "#2B271B" },
+  stepNum: { fontSize: 13, fontWeight: "700", color: "#8C8273" },
   stepNumActive: { color: "#fff" },
   stepLine: {
     width: 40,
     height: 2,
-    backgroundColor: "#eee",
+    backgroundColor: "#E3DACB",
     marginHorizontal: 4,
   },
-  stepLineActive: { backgroundColor: "#6200ee" },
+  stepLineActive: { backgroundColor: "#2B271B" },
   stepLabel: {
     fontSize: 13,
-    color: "#888",
+    color: "#8C8273",
     marginBottom: 12,
     fontWeight: "600",
   },
@@ -364,40 +364,40 @@ const styles = StyleSheet.create({
     gap: 12,
     backgroundColor: "#fff",
     borderWidth: 1.5,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     borderRadius: 14,
     paddingVertical: 14,
     marginBottom: 20,
     elevation: 1,
   },
   googleIcon: { fontSize: 18, fontWeight: "900", color: "#4285F4" },
-  googleBtnText: { fontSize: 16, fontWeight: "600", color: "#333" },
+  googleBtnText: { fontSize: 16, fontWeight: "600", color: "#2B271B" },
   dividerRow: {
     flexDirection: "row",
     alignItems: "center",
     marginBottom: 20,
     gap: 10,
   },
-  dividerLine: { flex: 1, height: 1, backgroundColor: "#e0e0e0" },
-  dividerText: { fontSize: 13, color: "#aaa" },
+  dividerLine: { flex: 1, height: 1, backgroundColor: "#E3DACB" },
+  dividerText: { fontSize: 13, color: "#A69C8C" },
   inputRow: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     paddingHorizontal: 14,
     marginBottom: 14,
   },
-  input: { flex: 1, paddingVertical: 14, fontSize: 16, color: "#333" },
+  input: { flex: 1, paddingVertical: 14, fontSize: 16, color: "#2B271B" },
   mainBtn: {
-    backgroundColor: "#6200ee",
+    backgroundColor: "#2B271B",
     paddingVertical: 15,
     borderRadius: 14,
     alignItems: "center",
     elevation: 3,
-    shadowColor: "#6200ee",
+    shadowColor: "#2B271B",
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.3,
     shadowRadius: 6,
@@ -410,16 +410,16 @@ const styles = StyleSheet.create({
     gap: 6,
     marginBottom: 16,
   },
-  sentTitle: { fontSize: 18, fontWeight: "700", color: "#333" },
+  sentTitle: { fontSize: 18, fontWeight: "700", color: "#2B271B" },
   sentDesc: {
     fontSize: 14,
-    color: "#666",
+    color: "#6E6455",
     textAlign: "center",
     lineHeight: 22,
   },
   resendBtn: { alignItems: "center", marginBottom: 12 },
-  resendText: { fontSize: 14, color: "#6200ee", fontWeight: "600" },
+  resendText: { fontSize: 14, color: "#2B271B", fontWeight: "600" },
   switchRow: { flexDirection: "row", justifyContent: "center", marginTop: 24 },
-  switchText: { fontSize: 15, color: "#888" },
-  switchLink: { fontSize: 15, color: "#6200ee", fontWeight: "700" },
+  switchText: { fontSize: 15, color: "#8C8273" },
+  switchLink: { fontSize: 15, color: "#2B271B", fontWeight: "700" },
 });

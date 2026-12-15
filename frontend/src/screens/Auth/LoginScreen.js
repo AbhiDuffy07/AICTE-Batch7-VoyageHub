@@ -81,7 +81,7 @@ export default function LoginScreen({ navigation }) {
           style={styles.backBtn}
           onPress={() => navigation.goBack()}
         >
-          <Ionicons name="arrow-back" size={24} color="#333" />
+          <Ionicons name="arrow-back" size={24} color="#2B271B" />
         </TouchableOpacity>
 
         <View style={styles.logoSection}>
@@ -97,7 +97,7 @@ export default function LoginScreen({ navigation }) {
           disabled={googleLoading}
         >
           {googleLoading ? (
-            <ActivityIndicator size="small" color="#333" />
+            <ActivityIndicator size="small" color="#2B271B" />
           ) : (
             <>
               <Text style={styles.googleIcon}>G</Text>
@@ -120,7 +120,7 @@ export default function LoginScreen({ navigation }) {
               <Ionicons
                 name="mail-outline"
                 size={20}
-                color="#6200ee"
+                color="#2B271B"
                 style={{ marginRight: 10 }}
               />
               <TextInput
@@ -131,13 +131,13 @@ export default function LoginScreen({ navigation }) {
                 keyboardType="email-address"
                 autoCapitalize="none"
                 autoCorrect={false}
-                placeholderTextColor="#aaa"
+                placeholderTextColor="#A69C8C"
               />
             </View>
             <TouchableOpacity
               style={[
                 styles.mainBtn,
-                sendingOTP && { backgroundColor: "#999" },
+                sendingOTP && { backgroundColor: "#8C8273" },
               ]}
               onPress={handleSendOTP}
               disabled={sendingOTP}
@@ -152,7 +152,7 @@ export default function LoginScreen({ navigation }) {
         ) : (
           <>
             <View style={styles.sentBox}>
-              <Ionicons name="mail" size={28} color="#6200ee" />
+              <Ionicons name="mail" size={28} color="#2B271B" />
               <Text style={styles.sentTitle}>Check Your Email</Text>
               <Text style={styles.sentDesc}>
                 6-digit code sent to{"\n"}
@@ -163,7 +163,7 @@ export default function LoginScreen({ navigation }) {
               <Ionicons
                 name="keypad-outline"
                 size={20}
-                color="#6200ee"
+                color="#2B271B"
                 style={{ marginRight: 10 }}
               />
               <TextInput
@@ -177,11 +177,11 @@ export default function LoginScreen({ navigation }) {
                 keyboardType="number-pad"
                 maxLength={6}
                 autoFocus
-                placeholderTextColor="#ccc"
+                placeholderTextColor="#CFC5B5"
               />
             </View>
             <TouchableOpacity
-              style={[styles.mainBtn, verifying && { backgroundColor: "#999" }]}
+              style={[styles.mainBtn, verifying && { backgroundColor: "#8C8273" }]}
               onPress={handleVerifyOTP}
               disabled={verifying}
             >
@@ -221,8 +221,8 @@ const styles = StyleSheet.create({
   backBtn: { marginBottom: 20 },
   logoSection: { alignItems: "center", marginBottom: 36 },
   logo: { fontSize: 52, marginBottom: 12 },
-  title: { fontSize: 28, fontWeight: "800", color: "#222", marginBottom: 6 },
-  subtitle: { fontSize: 16, color: "#888" },
+  title: { fontSize: 28, fontWeight: "800", color: "#2B271B", marginBottom: 6 },
+  subtitle: { fontSize: 16, color: "#8C8273" },
   googleBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -230,40 +230,40 @@ const styles = StyleSheet.create({
     gap: 12,
     backgroundColor: "#fff",
     borderWidth: 1.5,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     borderRadius: 14,
     paddingVertical: 14,
     marginBottom: 20,
     elevation: 1,
   },
   googleIcon: { fontSize: 18, fontWeight: "900", color: "#4285F4" },
-  googleBtnText: { fontSize: 16, fontWeight: "600", color: "#333" },
+  googleBtnText: { fontSize: 16, fontWeight: "600", color: "#2B271B" },
   dividerRow: {
     flexDirection: "row",
     alignItems: "center",
     marginBottom: 20,
     gap: 10,
   },
-  dividerLine: { flex: 1, height: 1, backgroundColor: "#e0e0e0" },
-  dividerText: { fontSize: 13, color: "#aaa" },
+  dividerLine: { flex: 1, height: 1, backgroundColor: "#E3DACB" },
+  dividerText: { fontSize: 13, color: "#A69C8C" },
   inputRow: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     paddingHorizontal: 14,
     marginBottom: 14,
   },
-  input: { flex: 1, paddingVertical: 14, fontSize: 16, color: "#333" },
+  input: { flex: 1, paddingVertical: 14, fontSize: 16, color: "#2B271B" },
   mainBtn: {
-    backgroundColor: "#6200ee",
+    backgroundColor: "#2B271B",
     paddingVertical: 15,
     borderRadius: 14,
     alignItems: "center",
     elevation: 3,
-    shadowColor: "#6200ee",
+    shadowColor: "#2B271B",
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.3,
     shadowRadius: 6,
@@ -276,16 +276,16 @@ const styles = StyleSheet.create({
     gap: 6,
     marginBottom: 16,
   },
-  sentTitle: { fontSize: 17, fontWeight: "700", color: "#333" },
+  sentTitle: { fontSize: 17, fontWeight: "700", color: "#2B271B" },
   sentDesc: {
     fontSize: 14,
-    color: "#666",
+    color: "#6E6455",
     textAlign: "center",
     lineHeight: 22,
   },
   resendBtn: { alignItems: "center", marginBottom: 12 },
-  resendText: { fontSize: 14, color: "#6200ee", fontWeight: "600" },
+  resendText: { fontSize: 14, color: "#2B271B", fontWeight: "600" },
   switchRow: { flexDirection: "row", justifyContent: "center", marginTop: 24 },
-  switchText: { fontSize: 15, color: "#888" },
-  switchLink: { fontSize: 15, color: "#6200ee", fontWeight: "700" },
+  switchText: { fontSize: 15, color: "#8C8273" },
+  switchLink: { fontSize: 15, color: "#2B271B", fontWeight: "700" },
 });
