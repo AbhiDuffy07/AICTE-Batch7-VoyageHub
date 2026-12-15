@@ -97,7 +97,7 @@ export default function FavoritesScreen({ navigation }) {
           <Image source={{ uri: dest.image }} style={styles.cardImage} />
         ) : (
           <View style={[styles.cardImage, styles.noImage]}>
-            <Ionicons name="image-outline" size={40} color="#ccc" />
+            <Ionicons name="image-outline" size={40} color="#CFC5B5" />
           </View>
         )}
 
@@ -106,7 +106,7 @@ export default function FavoritesScreen({ navigation }) {
           onPress={() => handleRemove(item)}
           activeOpacity={0.8}
         >
-          <Ionicons name="heart" size={20} color="#ff3b30" />
+          <Ionicons name="heart" size={20} color="#EF6E50" />
         </TouchableOpacity>
 
         <View style={styles.cardContent}>
@@ -116,7 +116,7 @@ export default function FavoritesScreen({ navigation }) {
               <Text style={styles.countryName}>{dest.country}</Text>
               <View style={styles.cardFooter}>
                 <View style={styles.ratingRow}>
-                  <Ionicons name="star" size={14} color="#FFD700" />
+                  <Ionicons name="star" size={14} color="#F2913F" />
                   <Text style={styles.ratingText}>{dest.rating}</Text>
                 </View>
                 <Text style={[styles.costText, { color: theme.primary }]}>
@@ -216,7 +216,7 @@ export default function FavoritesScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     flexDirection: "row",
     alignItems: "center",
@@ -254,7 +254,7 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
     overflow: "hidden",
   },
-  cardImage: { width: "100%", height: 180, backgroundColor: "#f0f0f0" },
+  cardImage: { width: "100%", height: 180, backgroundColor: "#ECE5DA" },
   noImage: { justifyContent: "center", alignItems: "center" },
   removeBtn: {
     position: "absolute",
@@ -269,13 +269,13 @@ const styles = StyleSheet.create({
     elevation: 2,
   },
   cardContent: { padding: 14 },
-  cityName: { fontSize: 20, fontWeight: "700", color: "#222", marginBottom: 2 },
-  countryName: { fontSize: 14, color: "#888", marginBottom: 8 },
+  cityName: { fontSize: 20, fontWeight: "700", color: "#2B271B", marginBottom: 2 },
+  countryName: { fontSize: 14, color: "#8C8273", marginBottom: 8 },
   cardFooter: { flexDirection: "row", alignItems: "center", gap: 12 },
   ratingRow: { flexDirection: "row", alignItems: "center", gap: 4 },
-  ratingText: { fontSize: 14, fontWeight: "600", color: "#333" },
+  ratingText: { fontSize: 14, fontWeight: "600", color: "#2B271B" },
   costText: { fontSize: 14, fontWeight: "700" },
-  attractionsText: { fontSize: 13, color: "#888" },
+  attractionsText: { fontSize: 13, color: "#8C8273" },
   emptyContainer: {
     flex: 1,
     justifyContent: "center",
@@ -286,12 +286,12 @@ const styles = StyleSheet.create({
   emptyTitle: {
     fontSize: 22,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 8,
   },
   emptyDesc: {
     fontSize: 15,
-    color: "#888",
+    color: "#8C8273",
     textAlign: "center",
     lineHeight: 22,
     marginBottom: 24,

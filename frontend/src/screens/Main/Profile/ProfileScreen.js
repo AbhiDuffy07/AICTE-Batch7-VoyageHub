@@ -43,22 +43,22 @@ const THEMES = [
   {
     id: "default",
     label: "🟣 Classic Purple",
-    primary: "#6200ee",
-    accent: "#00c853",
+    primary: "#2B271B",
+    accent: "#F2913F",
   },
   {
     id: "warm",
     label: "🟠 Warm Sunset",
-    primary: "#e65100",
-    accent: "#ffb300",
+    primary: "#EF6E50",
+    accent: "#F2913F",
   },
-  { id: "cool", label: "🔵 Cool Ocean", primary: "#0277bd", accent: "#00bcd4" },
-  { id: "rose", label: "🌸 Rose Gold", primary: "#ad1457", accent: "#ff6f91" },
+  { id: "cool", label: "🔵 Cool Ocean", primary: "#494232", accent: "#5F554B" },
+  { id: "rose", label: "🌸 Rose Gold", primary: "#EF6E50", accent: "#EF6E50" },
   {
     id: "forest",
     label: "🌿 Forest Green",
-    primary: "#2e7d32",
-    accent: "#81c784",
+    primary: "#F2913F",
+    accent: "#F2913F",
   },
 ];
 
@@ -259,7 +259,7 @@ export default function ProfileScreen({ navigation }) {
                       onChangeText={setNewName}
                       placeholder="Display name"
                       autoFocus
-                      placeholderTextColor="#aaa"
+                      placeholderTextColor="#A69C8C"
                     />
                     <TouchableOpacity
                       style={[
@@ -274,7 +274,7 @@ export default function ProfileScreen({ navigation }) {
                       style={styles.cancelNameBtn}
                       onPress={() => setEditingName(false)}
                     >
-                      <Ionicons name="close" size={20} color="#666" />
+                      <Ionicons name="close" size={20} color="#6E6455" />
                     </TouchableOpacity>
                   </View>
                 ) : (
@@ -296,7 +296,7 @@ export default function ProfileScreen({ navigation }) {
                 )}
                 <Text style={styles.emailText}>{user.email}</Text>
                 <View style={styles.verifiedBadge}>
-                  <Ionicons name="checkmark-circle" size={14} color="#00c853" />
+                  <Ionicons name="checkmark-circle" size={14} color="#F2913F" />
                   <Text style={styles.verifiedText}>Verified Account</Text>
                 </View>
               </View>
@@ -340,7 +340,7 @@ export default function ProfileScreen({ navigation }) {
                     <Ionicons name="sparkles" size={20} color={theme.primary} />
                   </View>
                   <Text style={styles.actionLabel}>Plan a New Trip</Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={styles.actionRow}
@@ -349,9 +349,9 @@ export default function ProfileScreen({ navigation }) {
                   }
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#e6f4ff" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#F7F3EC" }]}
                   >
-                    <Ionicons name="airplane" size={20} color="#0066cc" />
+                    <Ionicons name="airplane" size={20} color="#494232" />
                   </View>
                   <Text style={styles.actionLabel}>My Saved Trips</Text>
                   <View
@@ -366,7 +366,7 @@ export default function ProfileScreen({ navigation }) {
                       {tripCount}
                     </Text>
                   </View>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={styles.actionRow}
@@ -375,21 +375,21 @@ export default function ProfileScreen({ navigation }) {
                   }
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#fff3e6" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBF1E4" }]}
                   >
-                    <Ionicons name="compass" size={20} color="#ff9500" />
+                    <Ionicons name="compass" size={20} color="#F2913F" />
                   </View>
                   <Text style={styles.actionLabel}>Explore Destinations</Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={[styles.actionRow, { borderBottomWidth: 0 }]}
                   onPress={() => navigation.navigate("Favorites")}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#fff0f0" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBE5DF" }]}
                   >
-                    <Ionicons name="heart" size={20} color="#ff3b30" />
+                    <Ionicons name="heart" size={20} color="#EF6E50" />
                   </View>
                   <Text style={styles.actionLabel}>My Favourites</Text>
                   <View
@@ -404,7 +404,7 @@ export default function ProfileScreen({ navigation }) {
                       {favoriteCount}
                     </Text>
                   </View>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
               </View>
 
@@ -415,27 +415,27 @@ export default function ProfileScreen({ navigation }) {
                   onPress={() => setShowCurrencyModal(true)}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#e8f5e9" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBE9D8" }]}
                   >
-                    <Ionicons name="cash-outline" size={20} color="#2e7d32" />
+                    <Ionicons name="cash-outline" size={20} color="#F2913F" />
                   </View>
                   <Text style={styles.actionLabel}>Currency</Text>
                   <Text style={[styles.settingValue, { color: theme.primary }]}>
                     {selectedCurrency.symbol} {selectedCurrency.code}
                   </Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={styles.actionRow}
                   onPress={() => setShowThemeModal(true)}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#fce4ec" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBE5DF" }]}
                   >
                     <Ionicons
                       name="color-palette-outline"
                       size={20}
-                      color="#ad1457"
+                      color="#EF6E50"
                     />
                   </View>
                   <Text style={styles.actionLabel}>App Theme</Text>
@@ -445,14 +445,14 @@ export default function ProfileScreen({ navigation }) {
                       .slice(1)
                       .join(" ")}
                   </Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={[styles.actionRow, { borderBottomWidth: 0 }]}
                   onPress={toggleNotifications}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#e3f2fd" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#F7F3EC" }]}
                   >
                     <Ionicons
                       name={
@@ -461,7 +461,7 @@ export default function ProfileScreen({ navigation }) {
                           : "notifications-off"
                       }
                       size={20}
-                      color="#0277bd"
+                      color="#494232"
                     />
                   </View>
                   <Text style={styles.actionLabel}>Notifications</Text>
@@ -471,7 +471,7 @@ export default function ProfileScreen({ navigation }) {
                       {
                         backgroundColor: notificationsEnabled
                           ? theme.primary
-                          : "#ccc",
+                          : "#CFC5B5",
                       },
                     ]}
                   >
@@ -514,15 +514,15 @@ export default function ProfileScreen({ navigation }) {
                 style={styles.signOutBtn}
                 onPress={handleSignOut}
               >
-                <Ionicons name="log-out-outline" size={20} color="#ff3b30" />
+                <Ionicons name="log-out-outline" size={20} color="#EF6E50" />
                 <Text style={styles.signOutText}>Sign Out</Text>
               </TouchableOpacity>
             </>
           ) : (
             <>
               <View style={styles.avatarSection}>
-                <View style={[styles.avatar, { backgroundColor: "#e0e0e0" }]}>
-                  <Ionicons name="person" size={40} color="#999" />
+                <View style={[styles.avatar, { backgroundColor: "#E3DACB" }]}>
+                  <Ionicons name="person" size={40} color="#8C8273" />
                 </View>
                 <Text style={styles.displayName}>Not Signed In</Text>
                 <Text style={styles.emailText}>
@@ -562,27 +562,27 @@ export default function ProfileScreen({ navigation }) {
                   onPress={() => setShowCurrencyModal(true)}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#e8f5e9" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBE9D8" }]}
                   >
-                    <Ionicons name="cash-outline" size={20} color="#2e7d32" />
+                    <Ionicons name="cash-outline" size={20} color="#F2913F" />
                   </View>
                   <Text style={styles.actionLabel}>Currency</Text>
                   <Text style={[styles.settingValue, { color: theme.primary }]}>
                     {selectedCurrency.symbol} {selectedCurrency.code}
                   </Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={[styles.actionRow, { borderBottomWidth: 0 }]}
                   onPress={() => setShowThemeModal(true)}
                 >
                   <View
-                    style={[styles.actionIcon, { backgroundColor: "#fce4ec" }]}
+                    style={[styles.actionIcon, { backgroundColor: "#FBE5DF" }]}
                   >
                     <Ionicons
                       name="color-palette-outline"
                       size={20}
-                      color="#ad1457"
+                      color="#EF6E50"
                     />
                   </View>
                   <Text style={styles.actionLabel}>App Theme</Text>
@@ -592,7 +592,7 @@ export default function ProfileScreen({ navigation }) {
                       .slice(1)
                       .join(" ")}
                   </Text>
-                  <Ionicons name="chevron-forward" size={18} color="#ccc" />
+                  <Ionicons name="chevron-forward" size={18} color="#CFC5B5" />
                 </TouchableOpacity>
               </View>
 
@@ -658,7 +658,7 @@ export default function ProfileScreen({ navigation }) {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Select Currency</Text>
               <TouchableOpacity onPress={() => setShowCurrencyModal(false)}>
-                <Ionicons name="close" size={24} color="#333" />
+                <Ionicons name="close" size={24} color="#2B271B" />
               </TouchableOpacity>
             </View>
             <ScrollView>
@@ -717,7 +717,7 @@ export default function ProfileScreen({ navigation }) {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Choose Theme</Text>
               <TouchableOpacity onPress={() => setShowThemeModal(false)}>
-                <Ionicons name="close" size={24} color="#333" />
+                <Ionicons name="close" size={24} color="#2B271B" />
               </TouchableOpacity>
             </View>
             {THEMES.map((t) => (
@@ -778,7 +778,7 @@ export default function ProfileScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   loadingContainer: { flex: 1, justifyContent: "center", alignItems: "center" },
   header: {
     flexDirection: "row",
@@ -813,20 +813,20 @@ const styles = StyleSheet.create({
   displayName: {
     fontSize: 22,
     fontWeight: "700",
-    color: "#222",
+    color: "#2B271B",
     marginBottom: 4,
   },
-  emailText: { fontSize: 14, color: "#888", marginBottom: 8 },
+  emailText: { fontSize: 14, color: "#8C8273", marginBottom: 8 },
   verifiedBadge: {
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#e6f9ee",
+    backgroundColor: "#F7F3EC",
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 20,
   },
-  verifiedText: { fontSize: 12, color: "#00c853", fontWeight: "600" },
+  verifiedText: { fontSize: 12, color: "#F2913F", fontWeight: "600" },
   nameEditRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -835,12 +835,12 @@ const styles = StyleSheet.create({
   },
   nameInput: {
     borderWidth: 1,
-    borderColor: "#6200ee",
+    borderColor: "#2B271B",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 8,
     fontSize: 16,
-    color: "#333",
+    color: "#2B271B",
     minWidth: 160,
     backgroundColor: "#fff",
   },
@@ -852,7 +852,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   cancelNameBtn: {
-    backgroundColor: "#f0f0f0",
+    backgroundColor: "#ECE5DA",
     width: 36,
     height: 36,
     borderRadius: 18,
@@ -869,8 +869,8 @@ const styles = StyleSheet.create({
   },
   statCard: { flex: 1, alignItems: "center" },
   statNum: { fontSize: 22, fontWeight: "800", marginBottom: 4 },
-  statLbl: { fontSize: 12, color: "#888" },
-  statDivider: { width: 1, backgroundColor: "#eee", marginHorizontal: 8 },
+  statLbl: { fontSize: 12, color: "#8C8273" },
+  statDivider: { width: 1, backgroundColor: "#E3DACB", marginHorizontal: 8 },
   sectionCard: {
     backgroundColor: "#fff",
     borderRadius: 16,
@@ -881,7 +881,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 14,
   },
   actionRow: {
@@ -889,7 +889,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     paddingVertical: 12,
     borderBottomWidth: 1,
-    borderBottomColor: "#f5f5f5",
+    borderBottomColor: "#F3EEE6",
     gap: 12,
   },
   actionIcon: {
@@ -899,7 +899,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  actionLabel: { flex: 1, fontSize: 15, color: "#333", fontWeight: "500" },
+  actionLabel: { flex: 1, fontSize: 15, color: "#2B271B", fontWeight: "500" },
   settingValue: { fontSize: 13, fontWeight: "600", marginRight: 4 },
   countBadge: {
     borderRadius: 12,
@@ -921,7 +921,7 @@ const styles = StyleSheet.create({
     gap: 10,
     paddingVertical: 7,
   },
-  aboutText: { fontSize: 14, color: "#555" },
+  aboutText: { fontSize: 14, color: "#5F554B" },
   signOutBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -932,10 +932,10 @@ const styles = StyleSheet.create({
     paddingVertical: 14,
     marginBottom: 16,
     borderWidth: 1.5,
-    borderColor: "#ff3b30",
+    borderColor: "#EF6E50",
     elevation: 1,
   },
-  signOutText: { fontSize: 16, color: "#ff3b30", fontWeight: "600" },
+  signOutText: { fontSize: 16, color: "#EF6E50", fontWeight: "600" },
   signUpBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -977,7 +977,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: 20,
   },
-  modalTitle: { fontSize: 18, fontWeight: "700", color: "#333" },
+  modalTitle: { fontSize: 18, fontWeight: "700", color: "#2B271B" },
   modalOption: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -985,11 +985,11 @@ const styles = StyleSheet.create({
     padding: 14,
     borderRadius: 12,
     marginBottom: 8,
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
   },
   modalOptionSelected: { borderWidth: 1.5 },
-  modalOptionText: { fontSize: 15, color: "#333", fontWeight: "500" },
-  modalOptionSub: { fontSize: 12, color: "#888", marginTop: 2 },
+  modalOptionText: { fontSize: 15, color: "#2B271B", fontWeight: "500" },
+  modalOptionSub: { fontSize: 12, color: "#8C8273", marginTop: 2 },
   themePreviewRow: { flexDirection: "row", alignItems: "center" },
   themeColorDot: {
     width: 24,
