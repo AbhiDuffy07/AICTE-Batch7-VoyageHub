@@ -15,12 +15,12 @@ export default function BottomTabs() {
     <Tab.Navigator
       screenOptions={({ route }) => ({
         headerShown: false,
-        tabBarActiveTintColor: theme.primary, // ← WAS hardcoded #6200ee
-        tabBarInactiveTintColor: "#999",
+        tabBarActiveTintColor: theme.accent,
+        tabBarInactiveTintColor: "#8C8273",
         tabBarStyle: {
           backgroundColor: "#fff",
           borderTopWidth: 1,
-          borderTopColor: "#f0f0f0",
+          borderTopColor: "#ECE5DA",
           height: 62,
           paddingBottom: 8,
           paddingTop: 4,
