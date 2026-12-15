@@ -54,7 +54,7 @@ export default function DatePicker({ value, minimumDate, maximumDate, onChange }
           fontSize: 16,
           padding: 10,
           borderRadius: 10,
-          border: "1px solid #c4b5fd",
+          border: "1px solid #E3DACB",
           width: "100%",
           boxSizing: "border-box",
         }}
