@@ -93,7 +93,7 @@ export default function MyTripsScreen({ navigation }) {
   return (
     <View style={styles.container}>
       <CommonHeader
-        appName="✈️ My Trips"
+        appName="My Trips"
         tagline={
           trips.length > 0
             ? `${trips.length} saved adventure${trips.length > 1 ? "s" : ""}`
