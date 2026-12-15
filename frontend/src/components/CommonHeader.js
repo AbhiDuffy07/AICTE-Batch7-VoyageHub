@@ -2,9 +2,11 @@ import React from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../context/ThemeContext";
+import AppLogo from "./AppLogo";
 
 export default function CommonHeader({
-  appName = "🚀 VoyageHub",
+  appName = "VoyageHub",
+  showLogo = true,
   tagline = "Your AI-powered travel companion",
   showProfile = true,
   onProfilePress,
@@ -16,7 +18,10 @@ export default function CommonHeader({
     <View style={[styles.header, { backgroundColor: theme.primary }]}>
       <View style={styles.headerTop}>
         <View style={styles.headerText}>
-          <Text style={styles.appName}>{appName}</Text>
+          <View style={{ flexDirection: "row", alignItems: "center", marginBottom: 4 }}>
+            {showLogo && <AppLogo size={26} />}
+            <Text style={[styles.appName, { marginBottom: 0 }]}>{appName}</Text>
+          </View>
           <Text style={styles.tagline}>{tagline}</Text>
         </View>
         {showProfile && (
