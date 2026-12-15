@@ -60,8 +60,8 @@ export default function AccommodationDetailScreen({ route, navigation }) {
     luxury: "🏰 Luxury",
   };
   const tierColors = {
-    budget: "#00c853",
-    midrange: "#ff9800",
+    budget: "#F2913F",
+    midrange: "#F2913F",
     luxury: theme.primary,
   };
 
@@ -184,7 +184,7 @@ export default function AccommodationDetailScreen({ route, navigation }) {
                   </Text>
                 </View>
                 <View style={styles.ratingBox}>
-                  <Ionicons name="star" size={14} color="#FFD700" />
+                  <Ionicons name="star" size={14} color="#F2913F" />
                   <Text style={styles.ratingText}>{hotel.rating}</Text>
                 </View>
               </View>
@@ -220,7 +220,7 @@ export default function AccommodationDetailScreen({ route, navigation }) {
                   <Text style={styles.bookBtnText}>Booking.com</Text>
                 </TouchableOpacity>
                 <TouchableOpacity
-                  style={[styles.bookBtn, { backgroundColor: "#ff5722" }]}
+                  style={[styles.bookBtn, { backgroundColor: "#EF6E50" }]}
                   onPress={() => openAgoda(hotel.name)}
                 >
                   <Ionicons name="open-outline" size={16} color="#fff" />
@@ -237,7 +237,7 @@ export default function AccommodationDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     position: "absolute",
     top: 0,
@@ -262,7 +262,7 @@ const styles = StyleSheet.create({
   },
   headerCenter: { flex: 1, alignItems: "center" },
   headerTitle: { fontSize: 20, fontWeight: "bold", color: "#fff" },
-  headerSubtitle: { fontSize: 14, color: "#e0e0e0" },
+  headerSubtitle: { fontSize: 14, color: "#E3DACB" },
   content: { flex: 1, padding: 16 },
   budgetCard: {
     borderRadius: 16,
@@ -271,7 +271,7 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   budgetAmount: { fontSize: 32, fontWeight: "bold", color: "#fff" },
-  budgetLabel: { fontSize: 14, color: "#e0e0e0", marginTop: 4 },
+  budgetLabel: { fontSize: 14, color: "#E3DACB", marginTop: 4 },
   budgetSub: { fontSize: 13, color: "rgba(255,255,255,0.7)", marginTop: 2 },
   filterRow: { marginBottom: 16 },
   filterBtn: {
@@ -281,15 +281,15 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     marginRight: 8,
     borderWidth: 2,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
   },
   filterBtnActive: {},
-  filterText: { fontSize: 13, fontWeight: "600", color: "#666" },
+  filterText: { fontSize: 13, fontWeight: "600", color: "#6E6455" },
   filterTextActive: { color: "#fff" },
   loadingBox: { alignItems: "center", paddingVertical: 40 },
-  loadingText: { marginTop: 12, fontSize: 14, color: "#666" },
+  loadingText: { marginTop: 12, fontSize: 14, color: "#6E6455" },
   errorBox: { alignItems: "center", padding: 24 },
-  errorText: { fontSize: 15, color: "#f44336", marginBottom: 12 },
+  errorText: { fontSize: 15, color: "#EF6E50", marginBottom: 12 },
   retryBtn: { paddingHorizontal: 24, paddingVertical: 10, borderRadius: 8 },
   retryText: { color: "#fff", fontWeight: "600" },
   card: {
@@ -317,22 +317,22 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   cardTopLeft: { flex: 1, marginRight: 8 },
-  hotelName: { fontSize: 16, fontWeight: "700", color: "#333" },
-  hotelType: { fontSize: 12, color: "#888", marginTop: 2 },
+  hotelName: { fontSize: 16, fontWeight: "700", color: "#2B271B" },
+  hotelType: { fontSize: 12, color: "#8C8273", marginTop: 2 },
   ratingBox: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFF8DC",
+    backgroundColor: "#FBF1E4",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 12,
   },
-  ratingText: { fontSize: 14, fontWeight: "600", color: "#333", marginLeft: 4 },
-  hotelDesc: { fontSize: 14, color: "#666", lineHeight: 20, marginBottom: 8 },
+  ratingText: { fontSize: 14, fontWeight: "600", color: "#2B271B", marginLeft: 4 },
+  hotelDesc: { fontSize: 14, color: "#6E6455", lineHeight: 20, marginBottom: 8 },
   hotelPrice: {
     fontSize: 20,
     fontWeight: "bold",
-    color: "#00c853",
+    color: "#F2913F",
     marginBottom: 10,
   },
   highlights: {

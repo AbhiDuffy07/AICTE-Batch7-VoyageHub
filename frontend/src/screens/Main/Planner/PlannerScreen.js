@@ -170,10 +170,10 @@ export default function PlannerScreen({ navigation, route }) {
     const budgetUSD = getBudgetInUSD();
     if (!budgetUSD || !days || !members) return null;
     const ppd = Math.round(budgetUSD / (days * members));
-    if (ppd < 15) return { label: "⚠️ Very Tight", color: "#ff3b30", ppd };
-    if (ppd < 50) return { label: "🎒 Budget Travel", color: "#00c853", ppd };
+    if (ppd < 15) return { label: "⚠️ Very Tight", color: "#EF6E50", ppd };
+    if (ppd < 50) return { label: "🎒 Budget Travel", color: "#F2913F", ppd };
     if (ppd < 150) return { label: "✈️ Mid-Range", color: theme.primary, ppd };
-    return { label: "💎 Luxury", color: "#ff9500", ppd };
+    return { label: "💎 Luxury", color: "#F2913F", ppd };
   };
 
   const validateBudget = () => {
@@ -336,13 +336,13 @@ export default function PlannerScreen({ navigation, route }) {
               <Text style={styles.cityInfoCountry}>{cityData.country}</Text>
               <View style={styles.cityInfoStats}>
                 <View style={styles.cityInfoStat}>
-                  <Ionicons name="business-outline" size={16} color="#666" />
+                  <Ionicons name="business-outline" size={16} color="#6E6455" />
                   <Text style={styles.cityInfoStatText}>
                     {cityData.totalAttractions} attractions
                   </Text>
                 </View>
                 <View style={styles.cityInfoStat}>
-                  <Ionicons name="star" size={16} color="#FFD700" />
+                  <Ionicons name="star" size={16} color="#F2913F" />
                   <Text style={styles.cityInfoStatText}>{cityData.rating}</Text>
                 </View>
               </View>
@@ -350,7 +350,7 @@ export default function PlannerScreen({ navigation, route }) {
           )}
 
           <View style={styles.inputGroup}>
-            <Text style={styles.label}>📍 Destination</Text>
+            <Text style={styles.label}>Destination</Text>
             <View style={styles.inputContainer}>
               <Ionicons
                 name="location-outline"
@@ -363,7 +363,7 @@ export default function PlannerScreen({ navigation, route }) {
                 placeholder="e.g., Paris, Tokyo, New York"
                 value={destination}
                 onChangeText={handleDestinationChange}
-                placeholderTextColor="#999"
+                placeholderTextColor="#8C8273"
               />
             </View>
             {showSuggestions && suggestions.length > 0 && (
@@ -392,7 +392,7 @@ export default function PlannerScreen({ navigation, route }) {
           </View>
 
           <View style={styles.inputGroup}>
-            <Text style={styles.label}>📅 Travel Dates</Text>
+            <Text style={styles.label}>Travel Dates</Text>
             <View style={styles.dateRow}>
               <View style={styles.dateBox}>
                 <Text style={styles.dateLabel}>From</Text>
@@ -456,7 +456,7 @@ export default function PlannerScreen({ navigation, route }) {
           )}
 
           <View style={styles.inputGroup}>
-            <Text style={styles.label}>👥 Travel Group</Text>
+            <Text style={styles.label}>Travel Group</Text>
             <View style={styles.groupRow}>
               <View style={styles.groupTypeBox}>
                 <Text style={styles.dateLabel}>Type</Text>
@@ -494,7 +494,7 @@ export default function PlannerScreen({ navigation, route }) {
           </View>
 
           <View style={styles.inputGroup}>
-            <Text style={styles.label}>💰 Total Budget *</Text>
+            <Text style={styles.label}>Total Budget *</Text>
             <View style={styles.budgetRow}>
               <TouchableOpacity
                 style={[
@@ -532,7 +532,7 @@ export default function PlannerScreen({ navigation, route }) {
                   value={budget}
                   onChangeText={handleBudgetChange}
                   keyboardType="numeric"
-                  placeholderTextColor="#999"
+                  placeholderTextColor="#8C8273"
                 />
               </View>
             </View>
@@ -571,13 +571,13 @@ export default function PlannerScreen({ navigation, route }) {
             )}
 
             <Text style={styles.hint}>
-              💡 Budget covers in-destination expenses only — flights to get
+              Budget covers in-destination expenses only — flights to get
               there are excluded
             </Text>
           </View>
 
           <View style={styles.inputGroup}>
-            <Text style={styles.label}>🎯 Interests</Text>
+            <Text style={styles.label}>Interests</Text>
             <View style={styles.inputContainer}>
               <Ionicons
                 name="heart-outline"
@@ -590,7 +590,7 @@ export default function PlannerScreen({ navigation, route }) {
                 placeholder="e.g., food, museums, adventure"
                 value={interests}
                 onChangeText={setInterests}
-                placeholderTextColor="#999"
+                placeholderTextColor="#8C8273"
               />
             </View>
             <Text style={styles.hint}>
@@ -624,15 +624,15 @@ export default function PlannerScreen({ navigation, route }) {
           <TouchableOpacity
             style={[
               styles.generateButton,
-              { backgroundColor: theme.primary },
+              { backgroundColor: theme.accent },
               loading && styles.buttonDisabled,
             ]}
             onPress={handleGenerate}
             disabled={loading}
           >
-            <Ionicons name="sparkles" size={20} color="#fff" />
+            <Ionicons name="map-outline" size={20} color="#2B271B" />
             <Text style={styles.generateButtonText}>
-              {loading ? "Generating..." : "Generate Itinerary"}
+              {loading ? "Building your plan..." : "Build my itinerary"}
             </Text>
           </TouchableOpacity>
 
@@ -642,7 +642,7 @@ export default function PlannerScreen({ navigation, route }) {
               navigation.navigate("MainTabs", { screen: "MyTrips" })
             }
           >
-            <Ionicons name="book-outline" size={20} color="#00c853" />
+            <Ionicons name="book-outline" size={20} color="#F2913F" />
             <Text style={styles.myTripsButtonText}>My Saved Trips</Text>
           </TouchableOpacity>
 
@@ -661,7 +661,7 @@ export default function PlannerScreen({ navigation, route }) {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Select Group Type</Text>
               <TouchableOpacity onPress={() => setShowGroupPicker(false)}>
-                <Ionicons name="close" size={24} color="#333" />
+                <Ionicons name="close" size={24} color="#2B271B" />
               </TouchableOpacity>
             </View>
             {groupTypes.map((type) => (
@@ -713,7 +713,7 @@ export default function PlannerScreen({ navigation, route }) {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Select Currency</Text>
               <TouchableOpacity onPress={() => setShowCurrencyPicker(false)}>
-                <Ionicons name="close" size={24} color="#333" />
+                <Ionicons name="close" size={24} color="#2B271B" />
               </TouchableOpacity>
             </View>
             <ScrollView>
@@ -767,7 +767,7 @@ export default function PlannerScreen({ navigation, route }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     paddingTop: 50,
     paddingBottom: 20,
@@ -801,28 +801,28 @@ const styles = StyleSheet.create({
     marginBottom: 4,
     gap: 8,
   },
-  cityInfoTitle: { fontSize: 20, fontWeight: "700", color: "#333" },
-  cityInfoCountry: { fontSize: 14, color: "#666", marginBottom: 12 },
+  cityInfoTitle: { fontSize: 20, fontWeight: "700", color: "#2B271B" },
+  cityInfoCountry: { fontSize: 14, color: "#6E6455", marginBottom: 12 },
   cityInfoStats: { flexDirection: "row", gap: 16 },
   cityInfoStat: { flexDirection: "row", alignItems: "center", gap: 4 },
-  cityInfoStatText: { fontSize: 13, color: "#666", fontWeight: "500" },
+  cityInfoStatText: { fontSize: 13, color: "#6E6455", fontWeight: "500" },
   inputGroup: { marginBottom: 24 },
-  label: { fontSize: 16, fontWeight: "600", color: "#333", marginBottom: 10 },
+  label: { fontSize: 16, fontWeight: "600", color: "#2B271B", marginBottom: 10 },
   inputContainer: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     paddingHorizontal: 16,
   },
-  inputError: { borderColor: "#ff3b30", borderWidth: 1.5 },
+  inputError: { borderColor: "#EF6E50", borderWidth: 1.5 },
   inputIcon: { marginRight: 12 },
-  input: { flex: 1, paddingVertical: 16, fontSize: 16, color: "#333" },
+  input: { flex: 1, paddingVertical: 16, fontSize: 16, color: "#2B271B" },
   errorText: {
     fontSize: 13,
-    color: "#ff3b30",
+    color: "#EF6E50",
     marginTop: 6,
     fontWeight: "500",
   },
@@ -842,10 +842,10 @@ const styles = StyleSheet.create({
     flex: 1,
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     paddingHorizontal: 16,
   },
   conversionText: {
@@ -855,21 +855,21 @@ const styles = StyleSheet.create({
     marginLeft: 4,
   },
   budgetTierCard: {
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 10,
     padding: 12,
     marginTop: 10,
     borderLeftWidth: 4,
   },
   budgetTierLabel: { fontSize: 14, fontWeight: "700", marginBottom: 2 },
-  budgetTierDetail: { fontSize: 12, color: "#666", marginBottom: 4 },
-  budgetTierNote: { fontSize: 11, color: "#aaa", fontStyle: "italic" },
+  budgetTierDetail: { fontSize: 12, color: "#6E6455", marginBottom: 4 },
+  budgetTierNote: { fontSize: 11, color: "#A69C8C", fontStyle: "italic" },
   suggestionsContainer: {
     backgroundColor: "#fff",
     borderRadius: 12,
     marginTop: 8,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     maxHeight: 200,
     elevation: 3,
   },
@@ -879,28 +879,28 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 14,
     borderBottomWidth: 1,
-    borderBottomColor: "#f0f0f0",
+    borderBottomColor: "#ECE5DA",
   },
-  suggestionText: { fontSize: 14, color: "#333", flex: 1 },
+  suggestionText: { fontSize: 14, color: "#2B271B", flex: 1 },
   dateRow: { flexDirection: "row", gap: 12 },
   dateBox: { flex: 1 },
   dateLabel: {
     fontSize: 12,
-    color: "#666",
+    color: "#6E6455",
     marginBottom: 6,
     fontWeight: "500",
   },
   dateButton: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     padding: 14,
     gap: 8,
   },
-  dateText: { fontSize: 14, color: "#333", fontWeight: "500", flex: 1 },
+  dateText: { fontSize: 14, color: "#2B271B", fontWeight: "500", flex: 1 },
   durationBadge: {
     flexDirection: "row",
     alignItems: "center",
@@ -918,22 +918,22 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     padding: 14,
   },
-  groupTypeText: { fontSize: 14, color: "#333", fontWeight: "500" },
+  groupTypeText: { fontSize: 14, color: "#2B271B", fontWeight: "500" },
   membersBox: { flex: 1 },
   counterContainer: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     padding: 8,
   },
   counterButton: {
@@ -944,10 +944,10 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  counterValue: { fontSize: 16, fontWeight: "600", color: "#333" },
+  counterValue: { fontSize: 16, fontWeight: "600", color: "#2B271B" },
   hint: {
     fontSize: 12,
-    color: "#888",
+    color: "#8C8273",
     marginTop: 8,
     fontStyle: "italic",
     lineHeight: 18,
@@ -961,7 +961,7 @@ const styles = StyleSheet.create({
     gap: 8,
     flexWrap: "wrap",
   },
-  loginHintText: { flex: 1, fontSize: 13, color: "#555", lineHeight: 18 },
+  loginHintText: { flex: 1, fontSize: 13, color: "#5F554B", lineHeight: 18 },
   loginHintLink: { fontSize: 13, fontWeight: "700" },
   generateButton: {
     flexDirection: "row",
@@ -973,8 +973,8 @@ const styles = StyleSheet.create({
     elevation: 4,
     gap: 8,
   },
-  buttonDisabled: { backgroundColor: "#999" },
-  generateButtonText: { color: "#fff", fontSize: 17, fontWeight: "700" },
+  buttonDisabled: { backgroundColor: "#8C8273" },
+  generateButtonText: { color: "#2B271B", fontSize: 17, fontWeight: "800" },
   myTripsButton: {
     flexDirection: "row",
     backgroundColor: "#fff",
@@ -984,10 +984,10 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginTop: 12,
     borderWidth: 2,
-    borderColor: "#00c853",
+    borderColor: "#F2913F",
     gap: 8,
   },
-  myTripsButtonText: { color: "#00c853", fontSize: 16, fontWeight: "600" },
+  myTripsButtonText: { color: "#F2913F", fontSize: 16, fontWeight: "600" },
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.5)",
@@ -1006,7 +1006,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: 20,
   },
-  modalTitle: { fontSize: 18, fontWeight: "700", color: "#333" },
+  modalTitle: { fontSize: 18, fontWeight: "700", color: "#2B271B" },
   groupOption: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -1014,10 +1014,10 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 12,
     marginBottom: 8,
-    backgroundColor: "#f9f9f9",
+    backgroundColor: "#F7F3EC",
   },
   groupOptionSelected: { borderWidth: 2 },
-  groupOptionText: { fontSize: 16, color: "#333", fontWeight: "500" },
+  groupOptionText: { fontSize: 16, color: "#2B271B", fontWeight: "500" },
   groupOptionTextSelected: { fontWeight: "600" },
-  currencyLabelSmall: { fontSize: 11, color: "#888", marginTop: 2 },
+  currencyLabelSmall: { fontSize: 11, color: "#8C8273", marginTop: 2 },
 });

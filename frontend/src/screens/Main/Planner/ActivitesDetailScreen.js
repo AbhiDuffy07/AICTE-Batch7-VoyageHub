@@ -181,7 +181,7 @@ export default function ActivitiesDetailScreen({ route, navigation }) {
                   </View>
                 </View>
                 <View style={styles.ratingBadge}>
-                  <Ionicons name="star" size={14} color="#FFD700" />
+                  <Ionicons name="star" size={14} color="#F2913F" />
                   <Text style={styles.ratingText}>{item.rating}</Text>
                 </View>
               </View>
@@ -210,7 +210,7 @@ export default function ActivitiesDetailScreen({ route, navigation }) {
                   <Text style={styles.actionButtonText}>Book Tour</Text>
                 </TouchableOpacity>
                 <TouchableOpacity
-                  style={[styles.actionButton, { backgroundColor: "#00c853" }]}
+                  style={[styles.actionButton, { backgroundColor: "#F2913F" }]}
                   onPress={() => openMaps(item.name)}
                 >
                   <Ionicons name="map-outline" size={16} color="#fff" />
@@ -227,7 +227,7 @@ export default function ActivitiesDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     position: "absolute",
     top: 0,
@@ -252,7 +252,7 @@ const styles = StyleSheet.create({
   },
   headerCenter: { flex: 1, alignItems: "center" },
   headerTitle: { fontSize: 20, fontWeight: "bold", color: "#fff" },
-  headerSubtitle: { fontSize: 14, color: "#e0e0e0" },
+  headerSubtitle: { fontSize: 14, color: "#E3DACB" },
   content: { flex: 1, padding: 16 },
   budgetInfo: {
     padding: 16,
@@ -275,15 +275,15 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     marginRight: 8,
     borderWidth: 2,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
   },
   filterButtonActive: {},
-  filterText: { fontSize: 13, fontWeight: "600", color: "#666" },
+  filterText: { fontSize: 13, fontWeight: "600", color: "#6E6455" },
   filterTextActive: { color: "#fff" },
   loadingBox: { alignItems: "center", paddingVertical: 40 },
-  loadingText: { marginTop: 12, fontSize: 14, color: "#666" },
+  loadingText: { marginTop: 12, fontSize: 14, color: "#6E6455" },
   errorBox: { alignItems: "center", padding: 24 },
-  errorText: { fontSize: 15, color: "#f44336", marginBottom: 12 },
+  errorText: { fontSize: 15, color: "#EF6E50", marginBottom: 12 },
   retryBtn: { paddingHorizontal: 24, paddingVertical: 10, borderRadius: 8 },
   retryText: { color: "#fff", fontWeight: "600" },
   card: {
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   cardHeaderLeft: { flex: 1, marginRight: 8 },
-  cardName: { fontSize: 16, fontWeight: "700", color: "#333", marginBottom: 4 },
+  cardName: { fontSize: 16, fontWeight: "700", color: "#2B271B", marginBottom: 4 },
   typeBadge: {
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -311,29 +311,29 @@ const styles = StyleSheet.create({
   ratingBadge: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFF8DC",
+    backgroundColor: "#FBF1E4",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 12,
   },
-  ratingText: { fontSize: 14, fontWeight: "600", color: "#333", marginLeft: 4 },
-  cardDesc: { fontSize: 14, color: "#666", lineHeight: 20, marginBottom: 8 },
+  ratingText: { fontSize: 14, fontWeight: "600", color: "#2B271B", marginLeft: 4 },
+  cardDesc: { fontSize: 14, color: "#6E6455", lineHeight: 20, marginBottom: 8 },
   unescoTag: {
-    backgroundColor: "#fff3cd",
+    backgroundColor: "#FBF1E4",
     padding: 6,
     borderRadius: 8,
     marginBottom: 8,
   },
-  unescoText: { fontSize: 12, color: "#856404", fontWeight: "600" },
+  unescoText: { fontSize: 12, color: "#6E6455", fontWeight: "600" },
   costText: {
     fontSize: 13,
-    color: "#ff9800",
+    color: "#F2913F",
     fontWeight: "600",
     marginBottom: 8,
   },
   freeText: {
     fontSize: 13,
-    color: "#00c853",
+    color: "#F2913F",
     fontWeight: "600",
     marginBottom: 8,
   },

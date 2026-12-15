@@ -67,8 +67,8 @@ export default function FoodDetailScreen({ route, navigation }) {
     finedining: "💎 Fine",
   };
   const tierColors = {
-    affordable: "#00c853",
-    midrange: "#ff9800",
+    affordable: "#F2913F",
+    midrange: "#F2913F",
     finedining: theme.primary,
   };
   const diets = ["Both", "Veg", "Non-Veg"];
@@ -132,9 +132,9 @@ export default function FoodDetailScreen({ route, navigation }) {
                 selectedDiet === d && {
                   backgroundColor:
                     d === "Veg"
-                      ? "#00c853"
+                      ? "#F2913F"
                       : d === "Non-Veg"
-                        ? "#f44336"
+                        ? "#EF6E50"
                         : theme.primary,
                   borderColor: "transparent",
                 },
@@ -226,7 +226,7 @@ export default function FoodDetailScreen({ route, navigation }) {
                   </Text>
                 </View>
                 <View style={styles.ratingBox}>
-                  <Ionicons name="star" size={14} color="#FFD700" />
+                  <Ionicons name="star" size={14} color="#F2913F" />
                   <Text style={styles.ratingText}>{r.rating}</Text>
                 </View>
               </View>
@@ -241,10 +241,10 @@ export default function FoodDetailScreen({ route, navigation }) {
                     {
                       backgroundColor:
                         r.dietary === "Veg"
-                          ? "#e8f5e9"
+                          ? "#FBE9D8"
                           : r.dietary === "Non-Veg"
-                            ? "#fce4ec"
-                            : "#fff3e0",
+                            ? "#FBE5DF"
+                            : "#FBE9D8",
                     },
                   ]}
                 >
@@ -254,10 +254,10 @@ export default function FoodDetailScreen({ route, navigation }) {
                       {
                         color:
                           r.dietary === "Veg"
-                            ? "#00c853"
+                            ? "#F2913F"
                             : r.dietary === "Non-Veg"
-                              ? "#f44336"
-                              : "#ff9800",
+                              ? "#EF6E50"
+                              : "#F2913F",
                       },
                     ]}
                   >
@@ -282,7 +282,7 @@ export default function FoodDetailScreen({ route, navigation }) {
                   <Text style={styles.actionBtnText}>Zomato</Text>
                 </TouchableOpacity>
                 <TouchableOpacity
-                  style={[styles.actionBtn, { backgroundColor: "#00c853" }]}
+                  style={[styles.actionBtn, { backgroundColor: "#F2913F" }]}
                   onPress={() => openMaps(r.name)}
                 >
                   <Ionicons name="map-outline" size={16} color="#fff" />
@@ -299,7 +299,7 @@ export default function FoodDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     position: "absolute",
     top: 0,
@@ -324,10 +324,10 @@ const styles = StyleSheet.create({
   },
   headerCenter: { flex: 1, alignItems: "center" },
   headerTitle: { fontSize: 20, fontWeight: "bold", color: "#fff" },
-  headerSubtitle: { fontSize: 14, color: "#e0e0e0" },
+  headerSubtitle: { fontSize: 14, color: "#E3DACB" },
   content: { flex: 1, padding: 16 },
   budgetCard: {
-    backgroundColor: "#ff9800",
+    backgroundColor: "#F2913F",
     borderRadius: 16,
     padding: 20,
     alignItems: "center",
@@ -335,7 +335,7 @@ const styles = StyleSheet.create({
   },
   budgetAmount: { fontSize: 32, fontWeight: "bold", color: "#fff" },
   budgetLabel: { fontSize: 14, color: "#fff", marginTop: 4 },
-  budgetSub: { fontSize: 13, color: "#fff3e0", marginTop: 2 },
+  budgetSub: { fontSize: 13, color: "#FBE9D8", marginTop: 2 },
   dietRow: { flexDirection: "row", gap: 8, marginBottom: 12 },
   dietBtn: {
     flex: 1,
@@ -343,10 +343,10 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     alignItems: "center",
     borderWidth: 2,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     backgroundColor: "#fff",
   },
-  dietText: { fontSize: 13, fontWeight: "600", color: "#666" },
+  dietText: { fontSize: 13, fontWeight: "600", color: "#6E6455" },
   filterRow: { marginBottom: 16 },
   filterBtn: {
     backgroundColor: "#fff",
@@ -355,15 +355,15 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     marginRight: 8,
     borderWidth: 2,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
   },
   filterBtnActive: {},
-  filterText: { fontSize: 13, fontWeight: "600", color: "#666" },
+  filterText: { fontSize: 13, fontWeight: "600", color: "#6E6455" },
   filterTextActive: { color: "#fff" },
   loadingBox: { alignItems: "center", paddingVertical: 40 },
-  loadingText: { marginTop: 12, fontSize: 14, color: "#666" },
+  loadingText: { marginTop: 12, fontSize: 14, color: "#6E6455" },
   errorBox: { alignItems: "center", padding: 24 },
-  errorText: { fontSize: 15, color: "#f44336", marginBottom: 12 },
+  errorText: { fontSize: 15, color: "#EF6E50", marginBottom: 12 },
   retryBtn: { paddingHorizontal: 24, paddingVertical: 10, borderRadius: 8 },
   retryText: { color: "#fff", fontWeight: "600" },
   card: {
@@ -391,18 +391,18 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   cardTopLeft: { flex: 1, marginRight: 8 },
-  restName: { fontSize: 16, fontWeight: "700", color: "#333" },
-  restInfo: { fontSize: 12, color: "#888", marginTop: 2 },
+  restName: { fontSize: 16, fontWeight: "700", color: "#2B271B" },
+  restInfo: { fontSize: 12, color: "#8C8273", marginTop: 2 },
   ratingBox: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFF8DC",
+    backgroundColor: "#FBF1E4",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 12,
   },
-  ratingText: { fontSize: 14, fontWeight: "600", color: "#333", marginLeft: 4 },
-  restDesc: { fontSize: 14, color: "#666", lineHeight: 20, marginBottom: 10 },
+  ratingText: { fontSize: 14, fontWeight: "600", color: "#2B271B", marginLeft: 4 },
+  restDesc: { fontSize: 14, color: "#6E6455", lineHeight: 20, marginBottom: 10 },
   infoRow: {
     flexDirection: "row",
     gap: 8,
@@ -410,21 +410,21 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   priceTag: {
-    backgroundColor: "#e8f5e9",
+    backgroundColor: "#FBE9D8",
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
   },
-  priceText: { fontSize: 14, fontWeight: "700", color: "#00c853" },
+  priceText: { fontSize: 14, fontWeight: "700", color: "#F2913F" },
   dietTag: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8 },
   dietTagText: { fontSize: 12, fontWeight: "600" },
   mustTryBox: {
-    backgroundColor: "#fff8e1",
+    backgroundColor: "#FBF1E4",
     padding: 8,
     borderRadius: 8,
     marginBottom: 10,
   },
-  mustTryText: { fontSize: 13, color: "#ff8f00" },
+  mustTryText: { fontSize: 13, color: "#F2913F" },
   buttonRow: { flexDirection: "row", gap: 8 },
   actionBtn: {
     flex: 1,

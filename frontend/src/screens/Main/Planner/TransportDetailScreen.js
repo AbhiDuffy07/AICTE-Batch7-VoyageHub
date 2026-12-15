@@ -139,7 +139,7 @@ export default function TransportDetailScreen({ route, navigation }) {
 
         {!loading && !error && data && (
           <>
-            <Text style={styles.sectionTitle}>🌍 Getting to {destination}</Text>
+            <Text style={styles.sectionTitle}>Getting to {destination}</Text>
             {data.getting_there?.map((option, i) => (
               <View key={i} style={styles.card}>
                 <View style={styles.cardRow}>
@@ -175,7 +175,7 @@ export default function TransportDetailScreen({ route, navigation }) {
               </View>
             ))}
 
-            <Text style={styles.sectionTitle}>🗺️ Getting Around</Text>
+            <Text style={styles.sectionTitle}>Getting Around</Text>
 
             {data.best_app && (
               <View style={styles.appCard}>
@@ -195,10 +195,10 @@ export default function TransportDetailScreen({ route, navigation }) {
 
             {data.daily_budget && (
               <View style={styles.appCard}>
-                <Ionicons name="cash-outline" size={22} color="#00c853" />
+                <Ionicons name="cash-outline" size={22} color="#F2913F" />
                 <Text style={styles.appText}>
                   Estimated daily transport:{" "}
-                  <Text style={{ fontWeight: "700", color: "#00c853" }}>
+                  <Text style={{ fontWeight: "700", color: "#F2913F" }}>
                     {data.daily_budget}
                   </Text>
                 </Text>
@@ -243,7 +243,7 @@ export default function TransportDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     position: "absolute",
     top: 0,
@@ -268,7 +268,7 @@ const styles = StyleSheet.create({
   },
   headerCenter: { flex: 1, alignItems: "center" },
   headerTitle: { fontSize: 20, fontWeight: "bold", color: "#fff" },
-  headerSubtitle: { fontSize: 14, color: "#e0e0e0" },
+  headerSubtitle: { fontSize: 14, color: "#E3DACB" },
   content: { flex: 1, padding: 16 },
   budgetCard: {
     borderRadius: 16,
@@ -282,14 +282,14 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 20,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 12,
     marginTop: 8,
   },
   loadingBox: { alignItems: "center", paddingVertical: 40 },
-  loadingText: { marginTop: 12, fontSize: 14, color: "#666" },
+  loadingText: { marginTop: 12, fontSize: 14, color: "#6E6455" },
   errorBox: { alignItems: "center", padding: 24 },
-  errorText: { fontSize: 15, color: "#f44336", marginBottom: 12 },
+  errorText: { fontSize: 15, color: "#EF6E50", marginBottom: 12 },
   retryBtn: { paddingHorizontal: 24, paddingVertical: 10, borderRadius: 8 },
   retryText: { color: "#fff", fontWeight: "600" },
   card: {
@@ -309,9 +309,9 @@ const styles = StyleSheet.create({
     marginRight: 12,
   },
   cardInfo: { flex: 1 },
-  optionType: { fontSize: 16, fontWeight: "700", color: "#333" },
-  optionMeta: { fontSize: 13, color: "#888", marginTop: 2 },
-  priceText: { fontSize: 16, fontWeight: "700", color: "#00c853" },
+  optionType: { fontSize: 16, fontWeight: "700", color: "#2B271B" },
+  optionMeta: { fontSize: 13, color: "#8C8273", marginTop: 2 },
+  priceText: { fontSize: 16, fontWeight: "700", color: "#F2913F" },
   bookBtn: {
     flexDirection: "row",
     paddingVertical: 10,
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     gap: 10,
     elevation: 2,
   },
-  appText: { fontSize: 14, color: "#333", flex: 1 },
+  appText: { fontSize: 14, color: "#2B271B", flex: 1 },
   aroundCard: {
     backgroundColor: "#fff",
     borderRadius: 16,
@@ -349,9 +349,9 @@ const styles = StyleSheet.create({
     marginRight: 10,
   },
   aroundInfo: { flex: 1 },
-  aroundType: { fontSize: 15, fontWeight: "700", color: "#333" },
-  aroundCost: { fontSize: 13, color: "#00c853", fontWeight: "600" },
-  aroundDesc: { fontSize: 14, color: "#666", lineHeight: 20, marginBottom: 6 },
-  tipBox: { backgroundColor: "#fff8e1", padding: 8, borderRadius: 8 },
-  tipText: { fontSize: 13, color: "#ff8f00" },
+  aroundType: { fontSize: 15, fontWeight: "700", color: "#2B271B" },
+  aroundCost: { fontSize: 13, color: "#F2913F", fontWeight: "600" },
+  aroundDesc: { fontSize: 14, color: "#6E6455", lineHeight: 20, marginBottom: 6 },
+  tipBox: { backgroundColor: "#FBF1E4", padding: 8, borderRadius: 8 },
+  tipText: { fontSize: 13, color: "#F2913F" },
 });
