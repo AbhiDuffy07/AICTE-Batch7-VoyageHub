@@ -346,7 +346,7 @@ export default function ExploreScreen({ navigation }) {
           {searchQuery
             ? `Search: "${searchQuery}"`
             : activeFilter === "All"
-              ? "🌍 All Destinations"
+              ? "All destinations"
               : `${FILTER_ICONS[activeFilter]} ${activeFilter}`}
         </Text>
         <View
@@ -378,7 +378,7 @@ export default function ExploreScreen({ navigation }) {
           <Ionicons
             name={isFav ? "heart" : "heart-outline"}
             size={22}
-            color={isFav ? "#ff3b30" : "#fff"}
+            color={isFav ? "#EF6E50" : "#fff"}
           />
         </TouchableOpacity>
         <View style={styles.cardContent}>
@@ -388,14 +388,14 @@ export default function ExploreScreen({ navigation }) {
           </Text>
           <View style={styles.cardFooter}>
             <View style={styles.ratingRow}>
-              <Ionicons name="star" size={14} color="#FFD700" />
+              <Ionicons name="star" size={14} color="#F2913F" />
               <Text style={styles.rating}>{item.rating}</Text>
             </View>
             <Text style={[styles.cost, { color: theme.primary }]}>
               {item.avgCost}
             </Text>
             <TouchableOpacity
-              style={[styles.planBtn, { backgroundColor: theme.primary }]}
+              style={[styles.planBtn, { backgroundColor: theme.accent }]}
               onPress={() =>
                 navigation.navigate("Planner", {
                   prefillDestination: item.city,
@@ -403,7 +403,7 @@ export default function ExploreScreen({ navigation }) {
                 })
               }
             >
-              <Text style={styles.planBtnText}>Plan Trip ✨</Text>
+              <Text style={styles.planBtnText}>Plan trip</Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -441,11 +441,11 @@ export default function ExploreScreen({ navigation }) {
           </TouchableOpacity>
         </View>
         <View style={styles.searchContainer}>
-          <Ionicons name="search" size={18} color="#999" />
+          <Ionicons name="search" size={18} color="#8C8273" />
           <TextInput
             style={styles.searchInput}
             placeholder="Search cities or countries..."
-            placeholderTextColor="#999"
+            placeholderTextColor="#8C8273"
             value={searchQuery}
             onChangeText={handleSearch}
           />
@@ -456,7 +456,7 @@ export default function ExploreScreen({ navigation }) {
                 setShowSuggestions(false);
               }}
             >
-              <Ionicons name="close-circle" size={18} color="#999" />
+              <Ionicons name="close-circle" size={18} color="#8C8273" />
             </TouchableOpacity>
           )}
         </View>
@@ -538,7 +538,7 @@ export default function ExploreScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     position: "absolute",
     top: 0,
@@ -570,7 +570,7 @@ const styles = StyleSheet.create({
     paddingVertical: 11,
     gap: 8,
   },
-  searchInput: { flex: 1, fontSize: 15, color: "#333" },
+  searchInput: { flex: 1, fontSize: 15, color: "#2B271B" },
   suggestionsBox: {
     backgroundColor: "#fff",
     borderRadius: 12,
@@ -583,10 +583,10 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 12,
     borderBottomWidth: 1,
-    borderBottomColor: "#f5f5f5",
+    borderBottomColor: "#F3EEE6",
   },
-  suggCity: { fontSize: 14, fontWeight: "600", color: "#333" },
-  suggCountry: { fontSize: 12, color: "#888" },
+  suggCity: { fontSize: 14, fontWeight: "600", color: "#2B271B" },
+  suggCountry: { fontSize: 12, color: "#8C8273" },
   suggPlan: { fontSize: 12, fontWeight: "700" },
   stickyBar: {
     position: "absolute",
@@ -603,13 +603,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: 20,
-    backgroundColor: "#f0f0f0",
+    backgroundColor: "#ECE5DA",
     borderWidth: 1.5,
-    borderColor: "#e0e0e0",
+    borderColor: "#E3DACB",
     gap: 5,
   },
   filterPillIcon: { fontSize: 13 },
-  filterText: { fontSize: 13, color: "#666", fontWeight: "600" },
+  filterText: { fontSize: 13, color: "#6E6455", fontWeight: "600" },
   filterTextActive: { color: "#fff" },
   resultsRow: {
     flexDirection: "row",
@@ -618,9 +618,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderTopWidth: 1,
-    borderTopColor: "#f0f0f0",
+    borderTopColor: "#ECE5DA",
   },
-  sectionTitle: { fontSize: 15, fontWeight: "700", color: "#333" },
+  sectionTitle: { fontSize: 15, fontWeight: "700", color: "#2B271B" },
   countBadge: {
     paddingHorizontal: 10,
     paddingVertical: 4,
@@ -635,7 +635,7 @@ const styles = StyleSheet.create({
     elevation: 3,
     overflow: "hidden",
   },
-  cardImage: { width: "100%", height: 200, backgroundColor: "#e0e0e0" },
+  cardImage: { width: "100%", height: 200, backgroundColor: "#E3DACB" },
   heartBtn: {
     position: "absolute",
     top: 12,
@@ -651,18 +651,18 @@ const styles = StyleSheet.create({
   cardTitle: {
     fontSize: 19,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 4,
   },
-  cardSubtitle: { fontSize: 13, color: "#666", marginBottom: 10 },
+  cardSubtitle: { fontSize: 13, color: "#6E6455", marginBottom: 10 },
   cardFooter: {
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
   },
   ratingRow: { flexDirection: "row", alignItems: "center", gap: 4 },
-  rating: { fontSize: 14, fontWeight: "600", color: "#333" },
+  rating: { fontSize: 14, fontWeight: "600", color: "#2B271B" },
   cost: { fontSize: 15, fontWeight: "700" },
   planBtn: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 8 },
-  planBtnText: { fontSize: 12, fontWeight: "700", color: "#fff" },
+  planBtnText: { fontSize: 12, fontWeight: "700", color: "#2B271B" },
 });
