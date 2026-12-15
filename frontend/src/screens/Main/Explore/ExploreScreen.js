@@ -21,6 +21,7 @@ import {
   getFavorites,
 } from "../../../services/supabase";
 import { useTheme } from "../../../context/ThemeContext";
+import AppLogo from "../../../components/AppLogo";
 
 const FILTERS = ["All", "Asia", "Europe", "Americas", "Africa", "Oceania"];
 const FILTER_ICONS = {
@@ -427,7 +428,10 @@ export default function ExploreScreen({ navigation }) {
       >
         <View style={styles.headerTopRow}>
           <View>
-            <Text style={styles.headerTitle}>🧭 Explore</Text>
+            <View style={{ flexDirection: "row", alignItems: "center" }}>
+              <AppLogo size={30} />
+              <Text style={styles.headerTitle}>Explore</Text>
+            </View>
             <Text style={styles.headerSubtitle}>
               Discover destinations worldwide
             </Text>
