@@ -9,7 +9,7 @@ import {
   Share as RNShare,
   StatusBar,
 } from "react-native";
-import MapView, { Marker } from "react-native-maps";
+import MapView, { Marker } from "../../../components/Maps";
 import { Ionicons } from "@expo/vector-icons";
 import { saveTrip } from "../../../services/supabase";
 import { useTheme } from "../../../context/ThemeContext";
