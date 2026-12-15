@@ -10,7 +10,7 @@ import {
   StatusBar,
   Modal,
 } from "react-native";
-import DateTimePicker from "@react-native-community/datetimepicker";
+import DateTimePicker from "../../../components/DatePicker";
 import { Ionicons } from "@expo/vector-icons";
 import { getTravelSuggestions } from "../../../services/api";
 import { getCurrentUser } from "../../../services/supabase";
