@@ -105,7 +105,7 @@ export default function MyTripsScreen({ navigation }) {
 
       {trips.length === 0 ? (
         <View style={styles.emptyContainer}>
-          <Ionicons name="airplane-outline" size={80} color="#ccc" />
+          <Ionicons name="airplane-outline" size={80} color="#CFC5B5" />
           <Text style={styles.emptyTitle}>No Trips Yet</Text>
           <Text style={styles.emptyText}>
             Start planning your adventures and save them here!
@@ -165,17 +165,17 @@ export default function MyTripsScreen({ navigation }) {
                     style={styles.deleteButton}
                     onPress={() => handleDelete(trip.id, trip.destination)}
                   >
-                    <Ionicons name="trash-outline" size={20} color="#ff3b30" />
+                    <Ionicons name="trash-outline" size={20} color="#EF6E50" />
                   </TouchableOpacity>
                 </View>
 
                 <View style={styles.cardContent}>
                   <View style={styles.infoRow}>
-                    <Ionicons name="calendar-outline" size={16} color="#666" />
+                    <Ionicons name="calendar-outline" size={16} color="#6E6455" />
                     <Text style={styles.infoText}>{trip.days} days</Text>
                   </View>
                   <View style={styles.infoRow}>
-                    <Ionicons name="time-outline" size={16} color="#666" />
+                    <Ionicons name="time-outline" size={16} color="#6E6455" />
                     <Text style={styles.infoText}>
                       {new Date(trip.created_at).toLocaleDateString("en-US", {
                         month: "short",
@@ -185,7 +185,7 @@ export default function MyTripsScreen({ navigation }) {
                     </Text>
                   </View>
                   <View style={styles.infoRow}>
-                    <Ionicons name="people-outline" size={16} color="#666" />
+                    <Ionicons name="people-outline" size={16} color="#6E6455" />
                     <Text style={styles.infoText}>
                       {trip.num_people || 1} · {trip.group_type || "solo"}
                     </Text>
@@ -221,7 +221,7 @@ export default function MyTripsScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   filterContainer: { flexDirection: "row", padding: 20, gap: 12 },
   filterButton: {
     paddingVertical: 8,
@@ -229,10 +229,10 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     backgroundColor: "#fff",
     borderWidth: 1,
-    borderColor: "#ddd",
+    borderColor: "#E3DACB",
   },
   filterButtonActive: {},
-  filterText: { fontSize: 14, color: "#666", fontWeight: "600" },
+  filterText: { fontSize: 14, color: "#6E6455", fontWeight: "600" },
   filterTextActive: { color: "#fff" },
   content: { flex: 1, paddingHorizontal: 20 },
   tripCard: {
@@ -252,7 +252,7 @@ const styles = StyleSheet.create({
   tripDestination: {
     fontSize: 20,
     fontWeight: "bold",
-    color: "#333",
+    color: "#2B271B",
     marginLeft: 8,
   },
   deleteButton: { padding: 8 },
@@ -263,7 +263,7 @@ const styles = StyleSheet.create({
     flexWrap: "wrap",
   },
   infoRow: { flexDirection: "row", alignItems: "center", gap: 6 },
-  infoText: { fontSize: 14, color: "#666" },
+  infoText: { fontSize: 14, color: "#6E6455" },
   viewButton: {
     flexDirection: "row",
     alignItems: "center",
@@ -277,9 +277,9 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: "#f5f5f5",
+    backgroundColor: "#F3EEE6",
   },
-  loadingText: { marginTop: 12, fontSize: 16, color: "#666" },
+  loadingText: { marginTop: 12, fontSize: 16, color: "#6E6455" },
   emptyContainer: {
     flex: 1,
     justifyContent: "center",
@@ -289,13 +289,13 @@ const styles = StyleSheet.create({
   emptyTitle: {
     fontSize: 24,
     fontWeight: "bold",
-    color: "#333",
+    color: "#2B271B",
     marginTop: 16,
     marginBottom: 8,
   },
   emptyText: {
     fontSize: 16,
-    color: "#666",
+    color: "#6E6455",
     textAlign: "center",
     marginBottom: 24,
   },

@@ -13,9 +13,9 @@ import { Ionicons } from "@expo/vector-icons";
 import { useTheme } from "../../../context/ThemeContext";
 
 const SLOT_COLORS = {
-  morning: "#ff9800",
-  afternoon: "#03a9f4",
-  evening: "#7c4dff",
+  morning: "#F2913F",
+  afternoon: "#5F554B",
+  evening: "#F2913F",
 };
 const SLOT_LABELS = {
   morning: "MORNING",
@@ -80,21 +80,21 @@ export default function TripDetailScreen({ route, navigation }) {
       label: "Food",
       sub: "Restaurants",
       icon: "🍽️",
-      color: "#ff9800",
+      color: "#F2913F",
       screen: "FoodDetail",
     },
     {
       label: "Activities",
       sub: "Things to do",
       icon: "🎭",
-      color: "#00897b",
+      color: "#5F554B",
       screen: "ActivitiesDetail",
     },
     {
       label: "Transport",
       sub: "Getting around",
       icon: "🚕",
-      color: "#e53935",
+      color: "#EF6E50",
       screen: "TransportDetail",
     },
   ];
@@ -129,19 +129,19 @@ export default function TripDetailScreen({ route, navigation }) {
           </View>
           <View style={styles.divider} />
           <View style={styles.summaryItem}>
-            <Ionicons name="cash-outline" size={20} color="#00c853" />
+            <Ionicons name="cash-outline" size={20} color="#F2913F" />
             <Text style={styles.summaryValue}>${budget}</Text>
             <Text style={styles.summaryLabel}>Budget</Text>
           </View>
           <View style={styles.divider} />
           <View style={styles.summaryItem}>
-            <Ionicons name="people-outline" size={20} color="#ff9800" />
+            <Ionicons name="people-outline" size={20} color="#F2913F" />
             <Text style={styles.summaryValue}>{members}</Text>
             <Text style={styles.summaryLabel}>{groupType}</Text>
           </View>
           <View style={styles.divider} />
           <View style={styles.summaryItem}>
-            <Ionicons name="time-outline" size={20} color="#e53935" />
+            <Ionicons name="time-outline" size={20} color="#EF6E50" />
             <Text style={styles.summaryValue}>
               {new Date(trip.created_at).toLocaleDateString("en-US", {
                 month: "short",
@@ -192,7 +192,7 @@ export default function TripDetailScreen({ route, navigation }) {
         <Text style={styles.sectionTitle}>Your Itinerary</Text>
         {days.length === 0 ? (
           <View style={styles.emptyBox}>
-            <Ionicons name="calendar-outline" size={40} color="#ccc" />
+            <Ionicons name="calendar-outline" size={40} color="#CFC5B5" />
             <Text style={styles.emptyText}>Itinerary data unavailable</Text>
           </View>
         ) : (
@@ -219,7 +219,7 @@ export default function TripDetailScreen({ route, navigation }) {
                       : "chevron-down"
                   }
                   size={20}
-                  color="#666"
+                  color="#6E6455"
                 />
               </TouchableOpacity>
 
@@ -300,7 +300,7 @@ export default function TripDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f5f5f5" },
+  container: { flex: 1, backgroundColor: "#F3EEE6" },
   header: {
     flexDirection: "row",
     alignItems: "center",
@@ -319,7 +319,7 @@ const styles = StyleSheet.create({
   },
   headerCenter: { flex: 1, alignItems: "center" },
   headerTitle: { fontSize: 20, fontWeight: "bold", color: "#fff" },
-  headerSub: { fontSize: 13, color: "#e0e0e0", marginTop: 2 },
+  headerSub: { fontSize: 13, color: "#E3DACB", marginTop: 2 },
   content: { flex: 1, padding: 16 },
   summaryCard: {
     backgroundColor: "#fff",
@@ -332,11 +332,11 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   summaryItem: { flex: 1, alignItems: "center", gap: 4 },
-  summaryValue: { fontSize: 14, fontWeight: "700", color: "#333" },
-  summaryLabel: { fontSize: 11, color: "#888" },
-  divider: { width: 1, height: 40, backgroundColor: "#eee" },
+  summaryValue: { fontSize: 14, fontWeight: "700", color: "#2B271B" },
+  summaryLabel: { fontSize: 11, color: "#8C8273" },
+  divider: { width: 1, height: 40, backgroundColor: "#E3DACB" },
   mapButton: {
-    backgroundColor: "#4CAF50",
+    backgroundColor: "#F2913F",
     borderRadius: 12,
     padding: 14,
     flexDirection: "row",
@@ -349,7 +349,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 12,
   },
   pillsGrid: { gap: 8, marginBottom: 20 },
@@ -397,17 +397,17 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   slotLabel: { fontSize: 11, fontWeight: "700" },
-  costFree: { fontSize: 12, color: "#00c853", fontWeight: "700" },
-  costPaid: { fontSize: 12, color: "#ff9800", fontWeight: "700" },
+  costFree: { fontSize: 12, color: "#F2913F", fontWeight: "700" },
+  costPaid: { fontSize: 12, color: "#F2913F", fontWeight: "700" },
   slotActivity: {
     fontSize: 15,
     fontWeight: "700",
-    color: "#333",
+    color: "#2B271B",
     marginBottom: 4,
   },
-  slotDesc: { fontSize: 13, color: "#666", lineHeight: 18, marginBottom: 6 },
+  slotDesc: { fontSize: 13, color: "#6E6455", lineHeight: 18, marginBottom: 6 },
   locationRow: { flexDirection: "row", alignItems: "center", gap: 4 },
   locationText: { fontSize: 12, fontWeight: "500" },
   emptyBox: { alignItems: "center", padding: 30 },
-  emptyText: { fontSize: 14, color: "#999", marginTop: 8 },
+  emptyText: { fontSize: 14, color: "#8C8273", marginTop: 8 },
 });
