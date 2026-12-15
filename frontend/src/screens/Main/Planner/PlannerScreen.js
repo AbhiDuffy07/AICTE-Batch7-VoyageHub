@@ -11,6 +11,7 @@ import {
   Modal,
 } from "react-native";
 import DateTimePicker from "../../../components/DatePicker";
+import AppLogo from "../../../components/AppLogo";
 import { Ionicons } from "@expo/vector-icons";
 import { getTravelSuggestions } from "../../../services/api";
 import { getCurrentUser } from "../../../services/supabase";
@@ -298,7 +299,10 @@ export default function PlannerScreen({ navigation, route }) {
           <Ionicons name="arrow-back" size={24} color="#fff" />
         </TouchableOpacity>
         <View style={styles.headerCenter}>
-          <Text style={styles.headerTitle}>✨ AI Travel Planner</Text>
+          <View style={{ flexDirection: "row", alignItems: "center" }}>
+            <AppLogo size={26} />
+            <Text style={styles.headerTitle}>AI Travel Planner</Text>
+          </View>
           <Text style={styles.headerSub}>Plan your perfect trip</Text>
         </View>
         <TouchableOpacity
