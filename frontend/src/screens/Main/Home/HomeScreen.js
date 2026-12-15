@@ -17,6 +17,7 @@ import { DESTINATIONS } from "../../../data/destinations";
 import { getCurrentUser, getTrips } from "../../../services/supabase";
 import { getMLRecommendations, predictBudget } from "../../../services/api";
 import { useTheme } from "../../../context/ThemeContext";
+import AppLogo from "../../../components/AppLogo";
 
 const { width } = Dimensions.get("window");
 
@@ -229,7 +230,10 @@ export default function HomeScreen({ navigation }) {
         {/* HEADER — uses theme.primary */}
         <View style={[styles.header, { backgroundColor: theme.primary }]}>
           <View style={styles.appNameRow}>
-            <Text style={styles.appName}>🚀 VoyageHub</Text>
+            <View style={{ flexDirection: "row", alignItems: "center" }}>
+              <AppLogo size={34} />
+              <Text style={styles.appName}>VoyageHub</Text>
+            </View>
             <TouchableOpacity
               onPress={() => navigation.navigate("Profile")}
               style={styles.profileBtn}
