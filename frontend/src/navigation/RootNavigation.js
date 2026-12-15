@@ -38,7 +38,13 @@ export default function RootNavigation() {
   }
 
   return (
-    <Stack.Navigator screenOptions={{ headerShown: false }}>
+    <Stack.Navigator
+      screenOptions={{
+        headerShown: false,
+        // On web, stack screens need a bounded height or their ScrollViews never scroll.
+        cardStyle: { flex: 1 },
+      }}
+    >
       <Stack.Screen
         name="Splash"
         component={SplashScreen}
