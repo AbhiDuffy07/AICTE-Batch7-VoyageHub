@@ -2,7 +2,8 @@ import React, { createContext, useContext, useState, useEffect } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const THEMES = {
-  default: { primary: "#6200ee", accent: "#00c853", name: "Classic Purple" },
+  default: { primary: "#2B271B", accent: "#F2913F", name: "VoyageHub" },
+  purple: { primary: "#6200ee", accent: "#00c853", name: "Classic Purple" },
   warm: { primary: "#e65100", accent: "#ffb300", name: "Warm Sunset" },
   cool: { primary: "#0277bd", accent: "#00bcd4", name: "Cool Ocean" },
   rose: { primary: "#ad1457", accent: "#ff6f91", name: "Rose Gold" },
